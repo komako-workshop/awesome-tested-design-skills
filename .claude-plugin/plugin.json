@@ -1,0 +1,11 @@
+{
+  "name": "find-design-skills",
+  "displayName": "Find Design Skills",
+  "version": "1.0.0",
+  "description": "Find, compare & shortlist 807 tested open-source design Skills (UI, landing pages, dashboards, motion, 3D, video, slides, diagrams) for Claude Code, Cursor & Codex. Returns a verified shortlist plus a side-by-side with/without comparison link. Free, zero login, advisor only: never installs a Skill or edits code.",
+  "author": { "name": "stringers.io", "url": "https://stringers.io/en/skills/" },
+  "homepage": "https://stringers.io/en/skills/",
+  "repository": "https://github.com/komako-workshop/find-design-skills",
+  "license": "MIT",
+  "keywords": ["design-skills", "agent-skills", "claude-code", "cursor", "codex", "ui-design", "motion-design", "frontend-design", "landing-page", "dashboard", "3d", "video", "slides", "diagrams"]
+}
