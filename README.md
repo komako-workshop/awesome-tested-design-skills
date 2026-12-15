@@ -9,9 +9,9 @@ Every open-source design Skill below was run on the same brief **with vs. withou
 preview real outputs & side-by-side videos before installing. Updated automatically every day.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![807+ tested · updated daily](https://img.shields.io/badge/807%2B%20tested-updated%20daily-141413.svg)](https://stringers.io/en/skills/)
-[![770 with vs. without comparisons](https://img.shields.io/badge/770-with%20vs.%20without%20comparisons-2e9f6b.svg)](https://stringers.io/en/skills/)
-[![27 publicly excluded](https://img.shields.io/badge/27-publicly%20excluded-c0392b.svg)](#publicly-excluded)
+[![832+ tested · updated daily](https://img.shields.io/badge/832%2B%20tested-updated%20daily-141413.svg)](https://stringers.io/en/skills/)
+[![794 with vs. without comparisons](https://img.shields.io/badge/794-with%20vs.%20without%20comparisons-2e9f6b.svg)](https://stringers.io/en/skills/)
+[![28 publicly excluded](https://img.shields.io/badge/28-publicly%20excluded-c0392b.svg)](#publicly-excluded)
 [![CI](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2e9f6b.svg)](LICENSE)
 
@@ -25,9 +25,9 @@ preview real outputs & side-by-side videos before installing. Updated automatica
 
 <p align="center"><sub>Real captures from the test library. Same brief, same model — the only difference is the Skill.</sub></p>
 
-**807 open-source design Skills tested side-by-side** (with vs. without on the same brief) · **780 curated cards** · **202 worth installing** · **770 with/without comparisons** · **27 publicly excluded**
+**832 open-source design Skills tested side-by-side** (with vs. without on the same brief) · **804 curated cards** · **211 worth installing** · **794 with/without comparisons** · **28 publicly excluded**
 
-Catalog last updated **2026-12-14**. Every `▶ Preview` link opens that Skill's side-by-side comparison on [stringers.io/en/skills](https://stringers.io/en/skills/) — free, no login.
+Catalog last updated **2026-12-15**. Every `▶ Preview` link opens that Skill's side-by-side comparison on [stringers.io/en/skills](https://stringers.io/en/skills/) — free, no login.
 
 ### Prefer to ask your agent?
 
@@ -53,16 +53,16 @@ Look at my current project's stack and pick a few design skills for de-AI-ing th
 ## Contents
 
 - [🔥 Latest Additions](#latest-additions)
-- [⭐ Worth Installing](#worth-installing) — 202 tested picks, by category
-  - [UI & Web](#worth-ui-web) (42)
+- [⭐ Worth Installing](#worth-installing) — 211 tested picks, by category
+  - [UI & Web](#worth-ui-web) (46)
   - [Scroll & Motion](#worth-scroll-motion) (31)
-  - [3D & WebGL](#worth-3d-webgl) (10)
-  - [Video & Remotion](#worth-video-remotion) (55)
+  - [3D & WebGL](#worth-3d-webgl) (11)
+  - [Video & Remotion](#worth-video-remotion) (58)
   - [Slides & Decks](#worth-slides-decks) (19)
-  - [Diagrams & Infographics](#worth-diagrams-infographics) (16)
+  - [Diagrams & Infographics](#worth-diagrams-infographics) (17)
   - [Brand & Posters](#worth-brand-posters) (29)
-- [📦 Full Catalog](#full-catalog) — the other 578 usable Skills
-- [🚫 Publicly Excluded](#publicly-excluded) — 27 tested duds
+- [📦 Full Catalog](#full-catalog) — the other 593 usable Skills
+- [🚫 Publicly Excluded](#publicly-excluded) — 28 tested duds
 - [🤖 Built-in Agent Skill](#built-in-agent-skill)
 - [🔬 Methodology & Daily Auto-Updates](#methodology)
 
@@ -70,22 +70,22 @@ Look at my current project's stack and pick a few design skills for de-AI-ing th
 
 ## 🔥 Latest Additions
 
-**57 Skills passed testing and joined the list with the 2026-12-14 update.** The highlights are below; the other 45 are in the lists further down. The same batch also sent 7 projects to the [excluded list](#publicly-excluded).
+**24 Skills passed testing and joined the list with the 2026-12-15 update.** The highlights are below; the other 12 are in the lists further down. The same batch also sent 1 project to the [excluded list](#publicly-excluded).
 
 | Name | Category | Stars | Tested takeaway | Preview | Added |
 | --- | --- | ---: | --- | --- | --- |
-| ⭐ [banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | Video & Remotion | 1.1k | One sentence turns a landscape photo or illustration into a 60fps, distortion-free, seamlessly looping 2.5D parallax short in about 5 minutes, with near-flawless results on landscapes. | [▶&nbsp;Preview](https://stringers.io/en/skills/#s=banana3-25d-parallax) | 2026&#8209;12&#8209;14 |
-| ⭐ [NB3 Pixel Character Craft](https://github.com/cayden970207/nb3-pixel-character-craft) | Brand & Posters | 180 | Worth installing if you make 2D pixel games: it makes Nano Banana 3 deliver walk/idle sprite sheets with a clean grid and eight directions that keep the same character, ready to drop into… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=nb3-pixel-character-craft) | 2026&#8209;12&#8209;14 |
-| ⭐ [Code Frames Anime Scenes](https://github.com/code-frames/codeframes-anime-scenes) | Video & Remotion | 113 | One sentence produces a Japanese-anime-style landscape short with layered wind and soft, hazy light, a clear step up from the bare model's flat vector image. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=codeframes-anime-scenes) | 2026&#8209;12&#8209;14 |
-| ⭐ [Claymation (clay stop-motion three.js)](https://github.com/fournarin/claymation) | 3D & WebGL | 37 | If you want a look that genuinely feels like hand-pressed clay stop-motion, this is the most reliable route from a single sentence: matte wax finish, finger impressions, miniature sets and… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=claymation-threejs) | 2026&#8209;12&#8209;14 |
-| ⭐ [video4repo](https://github.com/LeonChen7/video4repo) | Video & Remotion | 33 | The bare model can come up with a similar story, but with this skill installed it becomes an explainer with one consistent physical-object world that is understandable on mute, and it… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=video4repo) | 2026&#8209;12&#8209;14 |
-| ⭐ [Inkset](https://github.com/SeanLuis/inkset) | Brand & Posters | 3 | With it installed the logo is more restrained and leans toward a wordmark, so it may not impress at first glance more than the bare model. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=inkset-logo-identity) | 2026&#8209;12&#8209;14 |
-| ⭐ [Motion Graphics Master](https://github.com/synthixx/motion-graphics-master-skill) | Video & Remotion | 2 | Tested with the same model and script: once installed, the result goes from a "moving slideshow" to a one-take explainer short with a single accent color and text appearing with the words… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=motion-graphics-master) | 2026&#8209;12&#8209;14 |
-| ⭐ [Academic PPT Skill](https://github.com/Shubin-Wei/academic-ppt-skill) | Slides & Decks | 1 | Worth installing for lab meetings, academic talks and proposal defenses: in a same-model, same-brief comparison, the result looks more like a deck a researcher laid out by hand, with one… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=academic-ppt) | 2026&#8209;12&#8209;14 |
-| ⭐ [Any Building](https://github.com/sjapi/any-building) | 3D & WebGL | 1 | Once installed, a single sentence gets you a low-poly building in a consistent style, built from real outlines and photo-matched colors. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=any-building-lowpoly) | 2026&#8209;12&#8209;14 |
-| [Math-To-Manim](https://github.com/HarleyCoops/Math-To-Manim) | Video & Remotion | 3.2k | Worth installing for math or physics teaching animations. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=math-to-manim) | 2026&#8209;12&#8209;14 |
-| [Yuhe-chan Live2D Studio (nb3-live2d-studio Skill)](https://github.com/Misakago/langcore-live2d-studio) | Scroll & Motion | 3.1k | The built-in characters move with the finesse of anime mobile-game art and VTuber models: blinking, head turns, lip sync and hair spring-back all look good. | [▶&nbsp;Preview](https://stringers.io/en/skills/#s=langcore-live2d-studio) | 2026&#8209;12&#8209;14 |
-| [C++ 3D Styles](https://github.com/petergpt/cpp-3d-styles) | Video & Remotion | 1.2k | If you want an agent to deliver cinematic 3D shorts from code (product mood films, landing-page hero videos), the realistic route is clearly better than the bare model on the first pass… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=cpp-3d-styles) | 2026&#8209;12&#8209;14 |
+| ⭐ [unslop-anything](https://github.com/erkamyaman/unslop-anything) | UI & Web | 3.9k | It works best as a final pass: the heavier the AI look, the more visible the change (an aurora-gradient landing page became a restrained, credible "meeting minutes" style after a single… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=unslop-anything) | 2026&#8209;12&#8209;15 |
+| ⭐ [beautify-github-readme](https://github.com/oil-oil/beautify-github-readme) | Diagrams & Infographics | 2.1k | In a same-model, same-brief comparison, the model can produce a passable dark SVG without it; with it installed, the first screen uses the project's real output as the main visual, the… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=beautify-github-readme) | 2026&#8209;12&#8209;15 |
+| ⭐ [Cinema DNA (Fanxiang Aesthetics · cinema-dna-21x9x3)](https://github.com/dacnay816y62-hub/cinema-dna-21x9x3) | Video & Remotion | 1.7k | It does not make the visuals more explosive, but it clearly reduces continuity errors. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=cinema-dna-21x9x3) | 2026&#8209;12&#8209;15 |
+| ⭐ [antialgorithm](https://github.com/mankidev/antialgorithm) | UI & Web | 1.4k | Same model, same brief: without it, the landing page is a polished but generic off-white serif template, and the music festival poster came out as a purple sunset plus SOLSTICE both times… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=antialgorithm) | 2026&#8209;12&#8209;15 |
+| ⭐ [Threejs-Awesome-Graphics-Agent-Skills](https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills) | 3D & WebGL | 1.1k | Same model, same brief: after reading the library, the black hole's color layering, the blackness of its shadow and the disk texture look clearly more like a film poster, and per-frame… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=threejs-awesome-graphics-agent-skills) | 2026&#8209;12&#8209;15 |
+| ⭐ [shieldcn](https://github.com/jal-co/shieldcn) | UI & Web | 972 | For anyone writing an open-source README, installing it turns the first screen from a row of colorful shields.io badges into a shadcn look of a grid header image, grayscale rounded badges… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=shieldcn) | 2026&#8209;12&#8209;15 |
+| ⭐ [pexo-skills](https://github.com/pexoai/pexo-skills) | Video & Remotion | 843 | When you want frames that look like live-action, it is the easiest entry point in Claude Code: without it you only get a vector motion poster drawn in code (25 minutes), and with it you… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=pexo-skills) | 2026&#8209;12&#8209;15 |
+| ⭐ [ai-shortfilm-prompts](https://github.com/jnMetaCode/ai-shortfilm-prompts) | Video & Remotion | 608 | With the same model and the same one-line brief, Seedance output changes from an AI trailer look of "neon, lightning and giant mechs" into a realistic cinematic scene with a handmade feel… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=ai-shortfilm-prompts) | 2026&#8209;12&#8209;15 |
+| ⭐ [charles-skills](https://github.com/LemonFace0309/charles-skills) | UI & Web | 568 | Without it, the same model can still build a good-looking but templated dark landing page. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=charles-skills) | 2026&#8209;12&#8209;15 |
+| [raea](https://github.com/shinyobjectz/raea) | Video & Remotion | 6.4k | With the same model and the same brief, the 3D earbuds teaser made with raea has more considered lighting and shadow, is delivered in 4 minutes, and automatically catches issues such as… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=raea) | 2026&#8209;12&#8209;15 |
+| [dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin) | 3D & WebGL | 2.5k | This is a Blender 3D modeling workflow for DSH, not a UI or web skill. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=dsh-blender-plugin) | 2026&#8209;12&#8209;15 |
+| [video-podcast-maker](https://github.com/Agents365-ai/video-podcast-maker) | Video & Remotion | 1.8k | For a series of Chinese tech explainer videos, it delivers stable output that feels like a show: the voiceover gets straight to the point, subtitles land on the beat, and the camera pushes… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=video-podcast-maker) | 2026&#8209;12&#8209;15 |
 
 <sub>⭐ = made the Worth Installing list. The rest are situational: usable, but only for the right brief.</sub>
 
@@ -93,13 +93,13 @@ Look at my current project's stack and pick a few design skills for de-AI-ing th
 
 ## ⭐ Worth Installing
 
-The **202** Skills that held up best when run with vs. without on the same brief, grouped by what you are making and sorted by GitHub stars. A star count is not the verdict — read the takeaway, then hit `▶ Preview`.
+The **211** Skills that held up best when run with vs. without on the same brief, grouped by what you are making and sorted by GitHub stars. A star count is not the verdict — read the takeaway, then hit `▶ Preview`.
 
 [UI & Web](#worth-ui-web) · [Scroll & Motion](#worth-scroll-motion) · [3D & WebGL](#worth-3d-webgl) · [Video & Remotion](#worth-video-remotion) · [Slides & Decks](#worth-slides-decks) · [Diagrams & Infographics](#worth-diagrams-infographics) · [Brand & Posters](#worth-brand-posters)
 
 <a id="worth-ui-web"></a>
 
-### UI & Web (42)
+### UI & Web (46)
 
 Landing pages, dashboards, mobile app screens, component kits, design systems.
 
@@ -119,20 +119,24 @@ Landing pages, dashboards, mobile app screens, component kits, design systems.
 | [design-extract (designlang)](https://github.com/Manavarya09/design-extract) | 5.3k | MIT | It doesn't design for you; it points the AI at what the reference site looks like today. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=design-extract) |
 | [animal-island-ui](https://github.com/guokaigdg/animal-island-ui) | 5.3k | MIT | For warm, game-like interfaces, it gets the AI to produce a full, consistent, highly recognizable island-game UI in one pass (ribbon titles, chunky buttons, cloud pop-ups), clearly better… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=animal-island-ui) |
 | [Oil UI](https://github.com/oil-oil/oil-ui) | 4.6k | MIT | The same model can come up with good ideas without it; installing Oil UI is what turns them into a finished, consistent page without the AI template look. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=oil-ui) |
+| [unslop-anything](https://github.com/erkamyaman/unslop-anything) | 3.9k | MIT | It works best as a final pass: the heavier the AI look, the more visible the change (an aurora-gradient landing page became a restrained, credible "meeting minutes" style after a single… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=unslop-anything) |
 | [mono-color-skill](https://github.com/yanliudesign/mono-color-skill) | 3.8k | MIT | Turns AI image generation from cinematic mood shots into editorial posters with white space, color separation, and a convincingly printed look. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=mono-color-skill) |
 | [next-shadcn-admin-dashboard (Studio Admin)](https://github.com/arhamkhnz/next-shadcn-admin-dashboard) | 3.4k | MIT | Worth installing for multi-page admins: the AI added a new page in 1 minute 38 seconds that fits the whole site, and it re-skins automatically across light/dark and three color themes. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=next-shadcn-admin-dashboard) |
 | [MotionSites Web Builder (claude-skill)](https://github.com/Motionsites-AI/claude-skill) | 3.1k | Custom | Worth installing for product launch pages and brand heroes: it builds from existing good templates and adds a free real video, upgrading the hero from a static poster to a motion visual… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=claude-skill) |
 | [Kokonut UI](https://github.com/kokonut-labs/kokonutui) | 2.5k | MIT | For parts where feel matters, such as AI product UIs, payment confirmation, and skeuomorphic cards, it gives you tuned motion that rarely breaks. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=kokonutui) |
 | [dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill) | 1.4k | MIT | For SaaS, operations, and AI-usage dashboards that you glance at daily to find problems, it moves Claude Code's output from a nice-looking report to a usable workspace: denser above the… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=dashboard-design-skill) |
+| [antialgorithm](https://github.com/mankidev/antialgorithm) | 1.4k | MIT | Same model, same brief: without it, the landing page is a polished but generic off-white serif template, and the music festival poster came out as a purple sunset plus SOLSTICE both times… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=antialgorithm) |
 | [awesome-claude-design](https://github.com/rohitg00/awesome-claude-design) | 1.3k | MIT | A collection of DESIGN.md files organized by aesthetic school. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=rohitg00-awesome-claude-design) |
 | [StyleSeed](https://github.com/bitjaru/styleseed) | 1.1k | MIT | In same-model, same-prompt comparisons, pages with the skill are more restrained and better structured, with far fewer AI template patterns and invented numbers. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=styleseed) |
 | [Stringers](https://github.com/komako-workshop/stringers) | 981 | MIT | Worth installing for mobile apps: 301 iOS styles rendered on real devices can be picked by name, and the output closely follows the reference with a consistent tone that holds on later… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=stringers) |
 | [hue](https://github.com/dominikmartn/hue) | 976 | MIT | Install it if you ship pages for your own product or a client brand over the long term: a few extra minutes in the first round buys a brand Skill that keeps every later session on-model. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=hue) |
+| [shieldcn](https://github.com/jal-co/shieldcn) | 972 | MIT | For anyone writing an open-source README, installing it turns the first screen from a row of colorful shields.io badges into a shadcn look of a grid header image, grayscale rounded badges… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=shieldcn) |
 | [auteur](https://github.com/agiwhitelist/auteur) | 942 | MIT | Worth installing for storytelling single pages such as brand and launch pages. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=auteur) |
 | [refactoring-ui-skill](https://github.com/s0xDk/refactoring-ui-skill) | 720 | Custom | For admin dashboards, dashboards, and SaaS forms, it raises the floor at no cost: clearer hierarchy, tables that no longer overflow, buttons that don't steal attention. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=refactoring-ui-skill) |
 | [qiaomu-design](https://github.com/joeseesun/qiaomu-design) | 705 | MIT | Before starting, it offers four genuinely different visual directions. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=qiaomu-design) |
 | [awesome-ios-design-md](https://github.com/Meliwat/awesome-ios-design-md) | 669 | MIT | If you want an iOS prototype to carry the feel of an established app, this is the cheapest and most effective way: copy one file and it takes effect, and the UI comes out more unified and… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=awesome-ios-design-md) |
 | [refactoring-ui-skill](https://github.com/edisonmbli/refactoring-ui-skill) | 613 | Custom | For product UI like SaaS admins, settings pages, and forms, it makes AI drafts more restrained, more orderly, and less obviously AI-made. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=edisonmbli-refactoring-ui-skill) |
+| [charles-skills](https://github.com/LemonFace0309/charles-skills) | 568 | MIT | Without it, the same model can still build a good-looking but templated dark landing page. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=charles-skills) |
 | [scandinavian-design](https://github.com/ericzakariasson/scandinavian-design) | 453 | — | If you want a calm, restrained, black-and-white Nordic tool feel, it's the most reliable one-step option. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=scandinavian-design) |
 | [taste](https://github.com/jaytel0/taste) | 321 | — | With a set of reference images, it transfers that mood almost verbatim onto AI-generated pages, making it one of the most accurate options for style consistency. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=taste) |
 | [instalanding.ai](https://github.com/RayVelez27/instalanding.ai) | 299 | MIT | With it installed, AI landing pages move from the generic dark-gold-serif premium look to the feel of an industrial product site with a clear source, and the interactions feel more like a… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=instalanding-ai) |
@@ -194,7 +198,7 @@ Scroll storytelling, micro-interactions, animation libraries, transitions.
 
 <a id="worth-3d-webgl"></a>
 
-### 3D & WebGL (10)
+### 3D & WebGL (11)
 
 three.js scenes, shaders, Blender pipelines, interactive 3D.
 
@@ -204,6 +208,7 @@ three.js scenes, shaders, Blender pipelines, interactive 3D.
 | [Anatomy](https://github.com/wheresryan22/anatomy) | 31.3k | MIT | For docs, blogs, and hardware or developer landing pages, it's the easiest way to get a high-end isometric diagram you can pull apart and play with, with a usable result in 7–9 minutes. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=anatomy) |
 | [Scroll World](https://github.com/oso95/scroll-world) | 11.8k | MIT | With vs. without are two different things: without it, the model can only draw scenes in code; with it, you get a one-take scroll page that works as a brand film, and clay miniature worlds… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=scroll-world) |
 | [COBE Globe](https://github.com/shuding/cobe) | 6.1k | MIT | For the hero of a global SaaS or infrastructure site, it's the easiest and most reliable dotted globe: about 7KB of dependency, and the AI delivers a draggable globe with arcs and labels… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=cobe) |
+| [Threejs-Awesome-Graphics-Agent-Skills](https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills) | 1.1k | MIT | Same model, same brief: after reading the library, the black hole's color layering, the blackness of its shadow and the disk texture look clearly more like a film poster, and per-frame… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=threejs-awesome-graphics-agent-skills) |
 | [Open 3D Skills](https://github.com/Moh4696/open-3d-skills) | 725 | MIT | For 3D interactive "see inside" pages and quick product cuts for hardware, one prompt produces a product-site-grade result. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=open-3d-skills) |
 | [Holocloth](https://github.com/dmitrykurash/holocloth) | 216 | MIT | When you want a Y2K laser-foil cloth hero visual, it's a high-quality output machine out of the box, and the transparent PNGs go straight into layout. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=holocloth) |
 | [pmndrs/examples](https://github.com/pmndrs/examples) | 140 | MIT | Worth bookmarking if you build 3D for the web: pick an official scene, degit it, and with zero changes you get portfolio-grade output. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=examples) |
@@ -215,7 +220,7 @@ three.js scenes, shaders, Blender pipelines, interactive 3D.
 
 <a id="worth-video-remotion"></a>
 
-### Video & Remotion (55)
+### Video & Remotion (58)
 
 Launch films, explainers, code-rendered video, voiceover and editing workflows.
 
@@ -244,6 +249,7 @@ Launch films, explainers, code-rendered video, voiceover and editing workflows.
 | [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | 2.1k | Apache-2.0 | Worth installing if you make product launch videos, brand shorts, or kinetic type. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=motionmaxxing) |
 | [cinetic](https://github.com/Leonxlnx/cinetic) | 1.8k | MIT | Worth installing for product launch and feature-update videos. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=cinetic) |
 | [motion-graphics](https://github.com/Barty-Bart/motion-graphics) | 1.8k | Custom | A one-line product brief renders unattended into a 1080p product teaser MP4 with a soundtrack. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=motion-graphics) |
+| [Cinema DNA (Fanxiang Aesthetics · cinema-dna-21x9x3)](https://github.com/dacnay816y62-hub/cinema-dna-21x9x3) | 1.7k | — | It does not make the visuals more explosive, but it clearly reduces continuity errors. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=cinema-dna-21x9x3) |
 | [explainroo](https://github.com/vincentsch/explainroo) | 1.6k | MIT | If you need your agent to deliver explainer or product-walkthrough MP4s with natural voiceover, word-synced animation, and music, this is the easiest free offline option, and it finishes… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=explainroo) |
 | [wallstreet-explainer](https://github.com/HeyChengC/wallstreet-explainer) | 1.5k | Custom | Install it if you make Chinese finance or tech explainer shorts: fill in a shot list and get a finished video with voiceover and sound effects. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=wallstreet-explainer) |
 | [claude-video-effects](https://github.com/Vibha-Ramprakash/claude-video-effects) | 1.5k | Custom | If you shoot vertical talking-head video, installing it is the least effort: in two and a half minutes you get a 1080p clip with text behind the speaker, a spotlight, and glass cards. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=claude-video-effects) |
@@ -253,7 +259,9 @@ Launch films, explainers, code-rendered video, voiceover and editing workflows.
 | [Motion Graphics Skill Pack](https://github.com/charlie947/motion-graphics-skills) | 994 | MIT | For Vox-style explainers and milestone numbers, installing it produces distinctive output and not installing it produces homework; on launch videos and bar charts Opus 5.5 is already good… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=motion-graphics-skills) |
 | [claude-motion-design](https://github.com/howseen-ai/claude-motion-design) | 951 | MIT | Worth installing if you make product launch or promo shorts: from the same one-line prompt, the video has coherent transitions, tasteful type, music synced to cuts and 60fps, and looks… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=claude-motion-design) |
 | [NTSCRT](https://github.com/finnmckenty/NTSCRT) | 892 | MIT | If you want video to degrade like real old hardware, this is the easiest and most authentic add-on: once Claude is connected, output takes a minute, original audio is kept, and presets can… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=ntscrt) |
+| [pexo-skills](https://github.com/pexoai/pexo-skills) | 843 | MIT | When you want frames that look like live-action, it is the easiest entry point in Claude Code: without it you only get a vector motion poster drawn in code (25 minutes), and with it you… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=pexo-skills) |
 | [opus-video-skills (kinetic-reel / painted-animation)](https://github.com/tuzhechen2005/opus-video-skills) | 636 | Custom | kinetic-reel makes an editorial kinetic-type short with beat-synced music and transitions in 7 minutes, while the same model without it only manages PPT-style fades. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=opus-video-skills) |
+| [ai-shortfilm-prompts](https://github.com/jnMetaCode/ai-shortfilm-prompts) | 608 | MIT | With the same model and the same one-line brief, Seedance output changes from an AI trailer look of "neon, lightning and giant mechs" into a realistic cinematic scene with a handmade feel… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=ai-shortfilm-prompts) |
 | [product-launch-motion](https://github.com/AbubakrChan/product-launch-motion) | 605 | MIT | Same Opus, same brief: with the skill installed, the output goes from a "nice slideshow" to a Dribbble-grade launch motion piece where one UI block keeps morphing, cursor-driven and cut to… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=product-launch-motion) |
 | [Orkas VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 580 | MIT | For motion-graphics shorts like product launches and feature explainers, it gets the same model to deliver an MP4 with stronger layout opinions, narration, and subtitles. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=orkas-videostudio) |
 | [lemo-animi](https://github.com/lemomo-ai/lemo-animi) | 549 | Custom | Same one-line story, same model: with it installed you get a stop-motion short with shot planning, close-ups, performance, and music synced to beats; without it, a single moving… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=lemo-animi) |
@@ -311,7 +319,7 @@ Pitch decks, editable PPTX, HTML slides, carousels.
 
 <a id="worth-diagrams-infographics"></a>
 
-### Diagrams & Infographics (16)
+### Diagrams & Infographics (17)
 
 Architecture diagrams, charts, paper figures, infographics.
 
@@ -325,6 +333,7 @@ Architecture diagrams, charts, paper figures, infographics.
 | [markdown-viewer/skills (documd-visuals)](https://github.com/markdown-viewer/skills) | 3.4k | CC-BY-4.0 | For technical proposals, architecture reviews, and business recaps, it upgrades the same model's diagrams from engineer sketches to consulting-report quality, and generates them faster. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=markdown-viewer-skills) |
 | [stack-diagram](https://github.com/caru-ini/stack-diagram) | 3.2k | MIT | Describe your tech stack in one sentence and get an engineering-style architecture diagram with official brand logos, proper grouping, and clean connectors. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=stack-diagram) |
 | [mcp\_excalidraw](https://github.com/yctimlin/mcp_excalidraw) | 2.7k | MIT | Gives a coding agent an Excalidraw whiteboard that screenshots and checks its own work. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=mcp-excalidraw) |
+| [beautify-github-readme](https://github.com/oil-oil/beautify-github-readme) | 2.1k | MIT | In a same-model, same-brief comparison, the model can produce a passable dark SVG without it; with it installed, the first screen uses the project's real output as the main visual, the… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=beautify-github-readme) |
 | [gimi-illustration](https://github.com/GiMi-Xiaomi/gimi-illustration-skill) | 740 | MIT | Worth installing if you write Chinese illustrated posts, WeChat Official Account articles, Xiaohongshu (RED) posts, or talking-head scripts: it turns pretty but empty AI images into… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=gimi-illustration-skill) |
 | [svg-diagram](https://github.com/bybit-exchange/svg-diagram) | 700 | MIT | Install it if you write technical docs that need architecture, flow, or sequence diagrams. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=svg-diagram) |
 | [EpicInfographics](https://github.com/OrRon/EpicInfographics) | 513 | MIT | With the same model and data, the skill turns infographics from "rounded cards plus bar chart" into publication-grade posters with a defined art style and a scene; Chinese-language and… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=epicinfographics) |
@@ -380,10 +389,10 @@ Logos, brand kits, posters, covers, illustrations, icons, social cards.
 
 ## 📦 Full Catalog
 
-The other **578** usable Skills. Each one works, but only for the right brief or with a caveat — the takeaway says which. Together with the 202 above, that is all **780** tested cards. Click a category to expand it.
+The other **593** usable Skills. Each one works, but only for the right brief or with a caveat — the takeaway says which. Together with the 211 above, that is all **804** tested cards. Click a category to expand it.
 
 <details>
-<summary><b>UI &amp; Web</b> · 146 more</summary>
+<summary><b>UI &amp; Web</b> · 148 more</summary>
 
 | Name | Stars | License | Tested takeaway | Preview |
 | --- | ---: | --- | --- | --- |
@@ -470,12 +479,14 @@ The other **578** usable Skills. Each one works, but only for the right brief or
 | [ChunUI](https://github.com/liseami/ChunUI) | 564 | MIT | Worth installing for SwiftUI iOS apps that want a restrained, premium look built on grayscale plus one brand color. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=chunui) |
 | [game-ui-design-workflow](https://github.com/guiguiyan930-source/game-ui-design-workflow) | 532 | MIT | A single screen won't look better (that comes from the image model), but multi-screen mobile game UI gets consistent style… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=game-ui-design-workflow) |
 | [ui-craft](https://github.com/educlopez/ui-craft) | 518 | MIT | Produces more restrained, neutral SaaS interfaces that look like a real product, with less of the template look. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=ui-craft) |
+| [awesome-vibe-coding-websites (VibeFather)](https://github.com/liyupi/awesome-vibe-coding-websites) | 515 | Custom | Same brief, same model (Opus 5.5), side by side: after reading the library the layout is more consistent and the components… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=awesome-vibe-coding-websites) |
 | [Coinbase Design System (CDS)](https://github.com/coinbase/cds) | 514 | Custom | For financial and trading React products, it reliably produces Coinbase-grade output that is clean, dependable, and holds up on… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=cds) |
 | [bencium-marketplace](https://github.com/bencium/bencium-marketplace) | 510 | MIT | Worth installing impact-designer for brand landing pages and campaign pages where you want less template look; the innovative… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=bencium-marketplace) |
 | [Material Design 3 UI/UX Skill](https://github.com/skydashnet/material-design-3-ui-skill) | 488 | MIT | It reliably produces clean, idiomatic Material 3 UIs that look like official Google products. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=material-design-3-ui-skill) |
 | [cnblocks (Svelte Shadcn Blocks · Veil)](https://github.com/SikandarJODD/cnblocks) | 445 | MIT | In a Svelte project, installing it almost guarantees a warm beige, serif-headline, visually consistent SaaS site. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=cnblocks) |
 | [k-style-ui-ux](https://github.com/vmc-inner-circle/k-style-ui-ux) | 421 | MIT | It produces a first draft of a Korean-style app: restrained whitespace, real photos, and a flow with no screen missing. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=k-style-ui-ux) |
 | [Glyph (@pmndrs/glyph)](https://github.com/pmndrs/glyph) | 420 | MIT | A good foundation for dynamic typography in WebGL/three.js: text stays sharp at any distance, and outlines, drop shadows, and… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=glyph) |
+| [uizze](https://github.com/uizze/uizze) | 407 | MIT | With uizze installed the overall look stays the same; what changes is the care taken: visuals fit the product better, error and… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=uizze) |
 | [Selia](https://github.com/nauvalazhar/selia) | 385 | MIT | For React admin and SaaS workbenches, it makes the AI produce consistent, restrained, solidly interactive blue-gray tool UIs. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=selia) |
 | [naksha-studio](https://github.com/Adityaraj0421/naksha-studio) | 361 | MIT | It makes page content more substantial and dashboard colors and charts tidier, but palette, type and overall feel look almost… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=naksha-studio) |
 | [drawesome](https://github.com/benjitaylor/drawesome) | 359 | MIT | For adding freehand drawing and annotation to a React product, it delivers inky strokes and a toolbar that morphs like a… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=drawesome) |
@@ -619,7 +630,7 @@ The other **578** usable Skills. Each one works, but only for the right brief or
 </details>
 
 <details>
-<summary><b>3D &amp; WebGL</b> · 70 more</summary>
+<summary><b>3D &amp; WebGL</b> · 74 more</summary>
 
 | Name | Stars | License | Tested takeaway | Preview |
 | --- | ---: | --- | --- | --- |
@@ -640,6 +651,7 @@ The other **578** usable Skills. Each one works, but only for the right brief or
 | [vgpu](https://github.com/vercel-labs/vgpu) | 2.9k | MIT | The visual character is nearly the same as without it; it doesn't improve taste. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=vercel-labs-vgpu) |
 | [dream-loop](https://github.com/achimala/dream-loop) | 2.8k | MIT | Pulls the model away from its default cartoon low-poly style toward the lighting and composition of a target screenshot. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=dream-loop) |
 | [Liquid DOM](https://github.com/AndrewPrifer/liquid-dom) | 2.6k | MIT | WebGPU liquid-glass refraction and dispersion are real effects that pure CSS can't produce, which suits concept clips and tech… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=liquid-dom) |
+| [dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin) | 2.5k | BSD-3-Clause | This is a Blender 3D modeling workflow for DSH, not a UI or web skill. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=dsh-blender-plugin) |
 | [sprite-stacking](https://github.com/danielwh2/sprite-stacking) | 2.3k | MIT | Worth installing if you make pixel games and need small objects that rotate 360°: one sentence yields output in 1–3 minutes… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=sprite-stacking) |
 | [Holo Card Studio](https://github.com/EverettFish/holo-card-studio) | 2.2k | Custom | The output has real thickness, gold edging, and layered parallax. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=holo-card-studio) |
 | [Kage (build-threejs-scroll-worlds)](https://github.com/MengTo/kage) | 1.8k | — | For 3D narrative pages where scrolling drives the camera, installing it makes the camera route and chapter pacing noticeably… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=kage) |
@@ -656,11 +668,14 @@ The other **578** usable Skills. Each one works, but only for the right brief or
 | [Athenaion](https://github.com/Leonxlnx/athenaion) | 740 | MIT | Athenaion is an ancient Greek world built in pure code by Opus 5.5 over 45 hours. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=athenaion) |
 | [RuiC Card Skill](https://github.com/HRuiCcc/RuiC-card-skill) | 738 | Custom | The Blender render and the editable card.blend are the real highlights; the result looks like a physically printed collectible… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=ruic-card-skill) |
 | [3dicon](https://github.com/samyost1/3dicon) | 691 | MIT | One sentence, about 10 minutes, and about &#36;1 gets you a looping 3D clay animated icon with a transparent background, with… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=3dicon) |
+| [Cloud Lab](https://github.com/lovisdotio/cloud-lab) | 689 | MIT | For a hero section where the sky is the star, installing it is a generational jump from "misty gradient" to "aerial footage… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=cloud-lab) |
 | [image-to-sculpt](https://github.com/gokayfem/image-to-sculpt) | 662 | MIT | It turns a single image into a printable blank model with real depth from the side, and quantifies how well it matches the… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=image-to-sculpt) |
 | [Clearwater](https://github.com/Aureliengmz/clearwater) | 541 | MIT | A single-file, photoreal real-time shallow-sea surface. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=clearwater) |
 | [StadiView (football-stadium)](https://github.com/thebuggeddev/football-stadium) | 496 | Custom | Not a general design skill but a well-polished single-file 3D seat-picker demo. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=football-stadium) |
 | [blueprint](https://github.com/Nyxera0x/blueprint) | 489 | MIT | Worth installing if you do architectural or interior visualization and want "sketch grows into a house" shorts: materials look… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=blueprint) |
+| [blender-to-web](https://github.com/cth9191/blender-to-web) | 458 | MIT | Its real strength is the heavy pipeline from cinematic Blender models to the web and a mature launch-page playbook. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=blender-to-web) |
 | [Baku](https://github.com/anomalyco/baku) | 444 | Custom | On the same task, both Baku and raw bpy succeeded 2/2, with equal or even near-identical aesthetics. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=baku-headless-blender) |
+| [creator-generalist (3d-generalist)](https://github.com/codepawl/creator-generalist) | 436 | MIT | With it installed, the same model's three.js cutaway scene is a clear step up in lighting, timber detail and overall polish… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=creator-generalist) |
 | [playbanana3](https://github.com/xikhar/playbanana3) | 424 | MIT | With an indoor single image and Nano Banana 3 depth/normal maps, it produces an impressive relightable 2.5D room you can throw… | [▶&nbsp;Preview](https://stringers.io/en/skills/#s=playbanana3) |
 | [Sylva](https://github.com/MengTo/sylva) | 367 | — | The original site is a top-tier Three.js moss landing page reference, but its code isn't licensed for reuse. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=sylva) |
 | [Agent Demos (same-brief multi-model prompt comparison library)](https://github.com/RezAIT00/agent-demos) | 366 | — | After reading the library the same model does do better: the voxel pyramid is structurally correct and the composition clearer… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=rezait-agent-demos) |
@@ -697,7 +712,7 @@ The other **578** usable Skills. Each one works, but only for the right brief or
 </details>
 
 <details>
-<summary><b>Video &amp; Remotion</b> · 126 more</summary>
+<summary><b>Video &amp; Remotion</b> · 134 more</summary>
 
 | Name | Stars | License | Tested takeaway | Preview |
 | --- | ---: | --- | --- | --- |
@@ -715,6 +730,7 @@ The other **578** usable Skills. Each one works, but only for the right brief or
 | [blender-skills](https://github.com/arjun988/blender-skills) | 7.0k | MIT | Worth installing as a style menu if you do Blender scenes or game art: once named, detail and color choices get more deliberate. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=arjun988-blender-skills) |
 | [FFrames](https://github.com/dmtrKovalenko/fframes) | 6.9k | MIT | Rendering is extremely fast (a 10-second 1080p60 clip takes 1–2 seconds, 25–45x faster than browser frame-by-frame screenshots)… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=fframes) |
 | [claude-animated-shorts (cartoon-3d-short)](https://github.com/mromidev/claude-animated-shorts) | 6.8k | MIT | Among code-driven cartoon story shorts, it has the texture closest to viral animation channels (3D town, outlined paper-doll… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=claude-animated-shorts) |
+| [raea](https://github.com/shinyobjectz/raea) | 6.4k | Custom | With the same model and the same brief, the 3D earbuds teaser made with raea has more considered lighting and shadow, is… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=raea) |
 | [SRT Whiteboard Animation](https://github.com/geeklee/srt-whiteboard-animation) | 6.1k | MIT | The pencil texture, where lines are actually drawn out, is clearly better than the model writing code to draw. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=srt-whiteboard-animation) |
 | [OneTake](https://github.com/feitangyuan/onetake) | 5.2k | Custom | Solid for one-take launch videos for SaaS, apps, and AI tools: coherent transitions, real motion blur, and a memorable ending. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=onetake) |
 | [skills (Scenario Agent Skills)](https://github.com/scenario-labs/skills) | 5.0k | MIT | The Blender expert skills get the AI to build noticeably more refined, product-grade hard-surface objects. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=scenario-labs-skills) |
@@ -741,12 +757,15 @@ The other **578** usable Skills. Each one works, but only for the right brief or
 | [rnskill](https://github.com/Pluviobyte/rnskill) | 1.8k | Custom | If you often make dark AI product videos, install rn-dark-saas-video on its own: with the same model, the frame goes from a dark… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=rnskill) |
 | [cinematic-skill](https://github.com/Moh4696/cinematic-skill) | 1.8k | MIT | For history, documentary, and explainer shorts built from narration plus photos, it lets an agent deliver, unattended, an… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=cinematic-skill) |
 | [claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) | 1.8k | MIT | On Opus 5.5, you can already make professional Remotion motion pieces without it. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=claude-remotion-skill) |
+| [video-podcast-maker](https://github.com/Agents365-ai/video-podcast-maker) | 1.8k | MIT | For a series of Chinese tech explainer videos, it delivers stable output that feels like a show: the voiceover gets straight to… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=video-podcast-maker) |
 | [line-art-animation](https://github.com/JDhruv14/line-art-animation) | 1.6k | MIT | For quiet, restrained Japanese-style or architectural-sketch line animation (including day-night transitions), it's clearly a… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=line-art-animation) |
 | [motion-video-kit (business-motion-film)](https://github.com/echris6/motion-video-kit) | 1.5k | MIT | Moves AI-made commercial shorts from "slideshow page-flips" to ads with a continuous shot, a full-frame subject, and a clear CTA. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=motion-video-kit) |
 | [manim\_skill](https://github.com/adithya-s-k/manim_skill) | 1.4k | MIT | The output has the standard 3b1b blackboard look and renders on the first try, but most of that look is already in Claude. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=manim-skill) |
 | [AVAL](https://github.com/pixel-point/aval) | 1.4k | MIT | It's a format and player that adds states like hover to 3D/AI-rendered animation and switches between them seamlessly in the… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=aval) |
+| [ghost-editor](https://github.com/kurbaitaev/ghost-editor) | 1.4k | MIT | Worth installing if you often shoot vertical talking-head videos and have a Mac: with the same footage, it adds designed frames… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=ghost-editor) |
 | [Adu's AI Editing Skill (adu-motion-video)](https://github.com/adunext/adu-motion-video) | 1.2k | MIT | Finished videos are more restrained and feel more like a knowledge show than free-form motion written by the same model. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=adu-motion-video) |
 | [C++ 3D Styles](https://github.com/petergpt/cpp-3d-styles) | 1.2k | MIT | If you want an agent to deliver cinematic 3D shorts from code (product mood films, landing-page hero videos), the realistic… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=cpp-3d-styles) |
+| [ChatCut agent-plugin](https://github.com/ChatCut-Inc/agent-plugin) | 1.2k | Apache-2.0 | It is the agent entry point to the ChatCut cloud editing service: once you are logged in and have bought credits, the agent can… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=chatcut-inc-agent-plugin) |
 | [Guizang product video skill](https://github.com/op7418/guizang-product-video-skill) | 1.0k | AGPL-3.0 | Worth installing for release-update videos of Web/React products: the frames show real components and real motion, with… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=guizang-product-video-skill) |
 | [director](https://github.com/s1dashu/director) | 901 | MIT | It doesn't make any single frame more striking. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=director) |
 | [visual-skills](https://github.com/smixs/visual-skills) | 895 | CC-BY-4.0 | Worth installing if you make AI shorts with Seedance/Kling/Veo: output goes from a string of pretty empty shots to a restrained… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=visual-skills) |
@@ -756,17 +775,21 @@ The other **578** usable Skills. Each one works, but only for the right brief or
 | [muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) | 775 | MIT | With it installed, the video follows the timeline of the Chinese storyboard, outfits stay consistent across segments, and no… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=muse-video-prompt-skill) |
 | [hyperframes-launches](https://github.com/heygen-com/hyperframes-launches) | 769 | Apache-2.0 | A near-gimme for roughly 10-second product UI clips: one sentence and 5-6 minutes gets you a polished, Apple-keynote-style clip. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=hyperframes-launches) |
 | [v2](https://github.com/agentnativeinc/v2) | 754 | MIT | v2 is version control and review tooling for agent video projects. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=v2) |
+| [video-production-skills](https://github.com/Pluviobyte/video-production-skills) | 735 | — | With the same model and the same one-line brief, the result changes from a "clean product demo" to a "launch film with large… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=video-production-skills) |
 | [claude-directory](https://github.com/pulkitxm/claude-directory) | 702 | Custom | A taste-reference wall of 145 AI web experiments: dark cinematic looks, big serifs, shaders, and type posters all produce good… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=claude-directory) |
 | [whiteboard-teacher-video](https://github.com/liangdabiao/whiteboard-teacher-video) | 636 | Custom | It reliably produces clean, restrained hand-drawn explainers that look like a teacher writing on a whiteboard live, with… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=whiteboard-teacher-video) |
+| [skills (HeyGen Skills)](https://github.com/heygen-com/skills) | 605 | MIT | On the same HeyGen Video Agent, installing it turns the result from a split-panel slideshow with the presenter squeezed into a… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=heygen-com-skills) |
 | [video-director](https://github.com/win4r/video-director) | 600 | MIT | With it installed, Claude's code animations go from busy demos to short films with clear pacing, readable on mute, no invented… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=video-director) |
 | [simon-skills](https://github.com/trustfuture/simon-skills) | 590 | MIT | If you run a faceless Chinese knowledge account and need steady weekly output, this whiteboard set unifies the art style and… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=simon-skills) |
 | [manim-web](https://github.com/maloyan/manim-web) | 534 | MIT | For math and science explainers with the authentic 3B1B blackboard look, it gets the feel most right. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=manim-web) |
 | [AI wedding video Skill (guiji-wedding-mv)](https://github.com/10291124jcjc-dotcom/guiji-wedding-mv) | 508 | — | For two-person short films such as weddings, proposals and anniversaries, the storyboards and reference-image plans it writes… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=guiji-wedding-mv) |
+| [Muse Video](https://github.com/LuoJiangYong/muse-video-skill) | 473 | MIT | It is a pre-production planning skill and does not produce video itself. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=muse-video-skill) |
 | [what-if-animation](https://github.com/kelano86/what-if-animation) | 471 | MIT | Built for "What if…" dusk stick-figure explainer shorts: one sentence yields a finished, mixed video with voiceover and sound… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=what-if-animation) |
 | [GPT code-to-video skill pack (video-code-studio)](https://github.com/zhenbai123/GPT-code-video-skills) | 429 | MIT | Code-only video looks almost the same as the same model without the Skill. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=gpt-code-video-skills) |
 | [paper-collage-ad-codex](https://github.com/Jane-xiaoer/paper-collage-ad-codex) | 429 | MIT | It gives the film one metaphor that runs through the whole piece and restrained voiceover, with a consistent editorial collage… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=paper-collage-ad-codex) |
 | [Explainer Video](https://github.com/kaomei/explainer-video) | 413 | MIT | For 2D science-explainer styles (Kurzgesagt-style flat cartoon, 3B1B-style math blackboard), one sentence yields a 20-second… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=kaomei-explainer-video) |
 | [skill-video-studio (/devrel-video)](https://github.com/aaitor/skill-video-studio) | 413 | MIT | It clicks through a live website, records it, and packages the result as a 1080p product video on a dark stage, with music, a… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=skill-video-studio) |
+| [Tesseract](https://github.com/mirage-hq/Tesseract) | 412 | Custom | The result is restrained, with careful typography and the feel of a launch-event opener, and it ships with a project file you… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=tesseract) |
 | [China (zahT3 promo film production log)](https://github.com/zahT3/china) | 387 | MIT | Not a general design Skill but a hit promo film's production archive, with code. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=china) |
 | [eian-riso-broll](https://github.com/YIAN6557/eian-riso-broll) | 377 | Custom | Output is clean and consistent, every word comes from the original script, and it avoids the subtitle area automatically; ten… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=eian-riso-broll) |
 | [hyperframes-motion-library](https://github.com/nutllwhy/hyperframes-motion-library) | 361 | MIT | The frames are restrained and clean and say only what the narration said. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=hyperframes-motion-library) |
@@ -886,7 +909,7 @@ The other **578** usable Skills. Each one works, but only for the right brief or
 </details>
 
 <details>
-<summary><b>Diagrams &amp; Infographics</b> · 33 more</summary>
+<summary><b>Diagrams &amp; Infographics</b> · 34 more</summary>
 
 | Name | Stars | License | Tested takeaway | Preview |
 | --- | ---: | --- | --- | --- |
@@ -914,6 +937,7 @@ The other **578** usable Skills. Each one works, but only for the right brief or
 | [ai-iso-skill (iso-figure)](https://github.com/MrBongoC/ai-iso-skill) | 400 | MIT | Name an object and it produces, in one pass, a black-and-white hairline isometric illustration you can press and play with, with… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=ai-iso-skill) |
 | [Archscribe](https://github.com/lazypay/Archscribe) | 397 | MIT | If you often pair technical articles or tweets with animated architecture diagrams, it is the easiest output pipeline: authentic… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=archscribe) |
 | [nature-figure-craft](https://github.com/Alto-R/nature-figure-craft) | 379 | MIT | Worth installing if you write papers: figures are more restrained and consistent, and most importantly, type still meets size… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=nature-figure-craft) |
+| [vibeX](https://github.com/Raja0sama/vibex) | 363 | MIT | If you are a backend or full-stack Vibe Coder who wants to see what you have built, it works well: diagrams come out about 2.5x… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=vibex) |
 | [mermaid-skill](https://github.com/WH-2099/mermaid-skill) | 305 | MIT | It makes AI-written Mermaid more reliable: niche diagram types like fishbone and radar come out right consistently and faster. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=mermaid-skill) |
 | [drawio-skills](https://github.com/bahayonghang/drawio-skills) | 304 | MIT | It makes the draw.io architecture and topology diagrams Claude draws more consistent and restrained, and keeps a YAML source you… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=drawio-skills) |
 | [Scientific Illustrator Agent](https://github.com/LY2260879/scientific-illustrator-agent) | 304 | — | Worth installing only on Windows with a licensed Illustrator and a hard requirement for a native editable .ai file. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=scientific-illustrator-agent) |
@@ -1028,11 +1052,12 @@ The other **578** usable Skills. Each one works, but only for the right brief or
 
 ## 🚫 Publicly Excluded
 
-**27 tested duds, listed in the open.** Each of these was run on the same brief and then dropped: archived, not actually installable, a broken installer, a login or billing wall, failed output — or simply no better than the bare model. Popular does not mean useful: 6 of them have 400★ or more, and the most-starred one, superdesign, has 7.7k★. The built-in Skill will never recommend any of these.
+**28 tested duds, listed in the open.** Each of these was run on the same brief and then dropped: archived, not actually installable, a broken installer, a login or billing wall, failed output — or simply no better than the bare model. Popular does not mean useful: 7 of them have 400★ or more, and the most-starred one, superdesign, has 7.7k★. The built-in Skill will never recommend any of these.
 
 | Name | Stars | Why it was excluded | Preview |
 | --- | ---: | --- | --- |
 | [superdesign](https://github.com/superdesigndev/superdesign) | 7.7k | Repo archived and unmaintained; in Claude Code the output looks nearly the same as the bare model's | [▶&nbsp;Preview](https://stringers.io/en/skills/#s=superdesign) |
+| [three-vue-tres (TvT.js)](https://github.com/hawk86104/three-vue-tres) | 2.5k | After reading the library the frame is more prone to overexposure and blur; only suits Vue teams already on TvT.js | [▶&nbsp;Preview](https://stringers.io/en/skills/#s=three-vue-tres) |
 | [Superdesign Skill](https://github.com/superdesigndev/superdesign-skill) | 1.1k | Requires login and credit billing; without the cloud connection the output looks nearly the same as the bare model's | [▶&nbsp;Preview](https://stringers.io/en/skills/#s=superdesign-skill) |
 | [portfolio-2025 (David Heckhoff)](https://github.com/davidhckh/portfolio-2025) | 892 | A single person's full portfolio with a non-commercial license; the 3D protagonist and assets can't be swapped, so not a reusable Skill | [▶&nbsp;Preview](https://stringers.io/en/skills/#s=portfolio-2025) |
 | [spiderbench](https://github.com/xikhar/spiderbench) | 563 | Not an installable Skill; a single Marvel-IP game sample whose license prohibits reuse | [▶&nbsp;Preview](https://stringers.io/en/skills/#s=spiderbench) |
