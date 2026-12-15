@@ -1,4 +1,4 @@
-"""Regression tests for the find-design-skills Skill. Standard library only.
+"""Regression tests for the built-in find-design-skills Skill, the plugin manifests and repo hygiene. Standard library only.
 
 Run:  python3 -m unittest discover -s tests
 Live data contract (optional, needs network):  FIND_DESIGN_SKILLS_LIVE=1 python3 -m unittest discover -s tests
@@ -26,7 +26,9 @@ CARDS_URL = 'https://stringers.io/skills/data/skills-cards.tar.gz'
 BASE_ZH = 'https://stringers.io/skills/'
 BASE_EN = 'https://stringers.io/en/skills/'
 CACHE_DIR = '/tmp/find-design-skills'
-INSTALL_CMD = 'npx skills add komako-workshop/find-design-skills'
+REPO = 'komako-workshop/awesome-tested-design-skills'
+INSTALL_CMD = 'npx skills add ' + REPO
+README_NAMES = ('README.md', 'README.zh-CN.md')
 
 # Highest-signal English triggers: all of them must sit in the first 250 characters of the description.
 EN_TRIGGERS_250 = (
@@ -44,6 +46,11 @@ ZH_TRIGGERS = (
 def read(*parts):
     with open(os.path.join(ROOT, *parts), encoding='utf-8') as f:
         return f.read()
+
+
+def stats():
+    """The library numbers of the last sync (written by scripts/generate_readme.py, never typed by hand)."""
+    return json.loads(read('data', 'catalog.json'))['stats']
 
 
 def skill_text():
@@ -79,6 +86,23 @@ def text_files():
             continue
         with open(path, encoding='utf-8') as f:
             yield os.path.relpath(path, ROOT), f.read()
+
+
+CATALOG_ROW = re.compile(r'^\|.*\]\(https://stringers\.io/(?:en/)?skills/#(?:compare|s)=[^)\s]+\) \|')
+
+
+def own_words(rel, text):
+    """The part of a file this repo wrote itself.
+
+    The READMEs and data/catalog.json also carry generated catalog rows that quote third-party project names and
+    test verdicts as they are (a project can be called "...-mcp", a verdict can talk about design tokens). Those
+    rows are held to the secret-format rules only; the vocabulary rules below apply to everything else.
+    """
+    if rel == os.path.join('data', 'catalog.json'):
+        return ''
+    if rel in README_NAMES:
+        return '\n'.join(line for line in text.splitlines() if not CATALOG_ROW.match(line))
+    return text
 
 
 def bash_blocks():
@@ -158,7 +182,7 @@ class TestFrontmatter(unittest.TestCase):
         self.assertIn('Skip routine code edits.', self.desc)
         self.assertIn('never installs a Skill', self.desc)
         self.assertIn('never edits code', self.desc)
-        self.assertIn('807', self.desc)
+        self.assertIn(str(stats()['tested']), self.desc)
 
 
 class TestWorkflowDoc(unittest.TestCase):
@@ -177,8 +201,10 @@ class TestWorkflowDoc(unittest.TestCase):
             self.assertTrue(url.startswith((BASE_ZH, BASE_EN)), url)
 
     def test_states_the_library_numbers(self):
-        for needle in ('807 open-source design Skills', '780 cards', 'expect 780', '27 excluded', '27 in `excluded.md`'):
-            self.assertIn(needle, self.text, needle)
+        n = stats()
+        for needle in ('%(tested)d open-source design Skills', '%(usable)d cards', 'expect %(usable)d', '%(excluded)d excluded',
+                       '%(excluded)d in `excluded.md`'):
+            self.assertIn(needle % n, self.text, needle)
         self.assertNotRegex(self.text, r'\b20 in `excluded\.md`')
 
     def test_has_the_four_steps_and_both_modes(self):
@@ -428,7 +454,7 @@ class TestManifests(unittest.TestCase):
         self.assertEqual(self.market['plugins'][0]['source'], './')
         self.assertEqual(self.plugin['license'], 'MIT')
         self.assertEqual(self.plugin['homepage'], BASE_EN)
-        self.assertEqual(self.plugin['repository'], 'https://github.com/komako-workshop/find-design-skills')
+        self.assertEqual(self.plugin['repository'], 'https://github.com/' + REPO)
 
     def test_no_user_config_token_or_server_fields(self):
         for manifest in (self.plugin, self.market):
@@ -437,22 +463,26 @@ class TestManifests(unittest.TestCase):
 
     def test_descriptions_sell_the_same_thing(self):
         for text in (self.plugin['description'], self.market['plugins'][0]['description']):
-            self.assertIn('807 tested open-source design Skills', text)
+            self.assertIn('%d tested open-source design Skills' % stats()['tested'], text)
 
 
 class TestRepoHygiene(unittest.TestCase):
     """Nothing in the repo may ask for, contain, or configure a credential."""
 
+    # Secret formats and temporary paths: forbidden in every file, generated catalog rows included.
     FORBIDDEN = (
         r'wt_',                                                  # hosted-service token prefix
-        r'(?i)api[ _-]?keys?',                                   # not even as a phrase
         r'/demo/', r'beta-skills',                               # temporary preview paths
-        r'(?i)userConfig', r'(?i)mcpServers', r'(?i)\bmcp\b',    # no MCP wiring of any kind
         r'sk-[A-Za-z0-9_-]{16,}', r'gh[pousr]_[A-Za-z0-9]{20,}', r'AKIA[0-9A-Z]{16}', r'xox[baprs]-',
         r'-----BEGIN [A-Z ]*PRIVATE KEY-----',
         r'(?i)\b[A-Z0-9_]*(API_?KEY|TOKEN|SECRET|PASSWORD)[A-Z0-9_]*\s*=',   # env-style assignments
         r'(?i)\bexport\s+[A-Z_]+=', r'(?i)authorization:\s', r'(?i)\bbearer\s+[A-Za-z0-9]',
         r'\$\{\{\s*secrets\.',                                   # CI must not need secrets either
+    )
+    # Vocabulary this repo must never use in its own words (see own_words).
+    FORBIDDEN_WORDS = (
+        r'(?i)api[ _-]?keys?',                                   # not even as a phrase
+        r'(?i)userConfig', r'(?i)mcpServers', r'(?i)\bmcp\b',    # no MCP wiring of any kind
     )
     SENSITIVE_WORD = re.compile(r'(?i)api[ _-]?keys?|\btokens?\b|\bsecrets?\b|credentials?|passwords?|密钥|口令|令牌')
     NEGATION = re.compile(r'(?i)\b(no|zero|never|not|without|nothing|0)\b|无需|不需要|不用|不要|没有|零|绝不|不会|从不')
@@ -461,12 +491,14 @@ class TestRepoHygiene(unittest.TestCase):
         for rel, text in text_files():
             for pattern in self.FORBIDDEN:
                 self.assertIsNone(re.search(pattern, text), '%s matches %s' % (rel, pattern))
+            for pattern in self.FORBIDDEN_WORDS:
+                self.assertIsNone(re.search(pattern, own_words(rel, text)), '%s matches %s' % (rel, pattern))
 
     def test_credential_words_only_appear_in_negated_sentences(self):
         for rel, text in text_files():
             if rel == 'LICENSE':
                 continue
-            for line in text.splitlines():
+            for line in own_words(rel, text).splitlines():
                 if self.SENSITIVE_WORD.search(line):
                     self.assertRegex(line, self.NEGATION, '%s: %s' % (rel, line.strip()[:120]))
 
@@ -500,14 +532,15 @@ class TestReadmesAndAssets(unittest.TestCase):
             self.assertLess(os.path.getsize(path), 5 * 1024 * 1024, rel)        # stays light on GitHub
 
     def test_both_readmes_show_install_assets_and_the_matching_language_link(self):
+        n = stats()
         for name, base in (('README.md', BASE_EN), ('README.zh-CN.md', BASE_ZH)):
             text = read(name)
             self.assertIn(INSTALL_CMD, text, name)
             for rel in self.ASSETS:
                 self.assertIn('(%s)' % rel, text, name)
             self.assertIn('(%s)' % base, text, name)
-            for number in ('807', '780', '27'):
-                self.assertIn(number, text, name)
+            for number in (n['tested'], n['usable'], n['excluded']):
+                self.assertRegex(text, r'\*\*%d\b' % number, name)
             self.assertIn('Stringers', text, name)
             for target in re.findall(r'\]\((?!https?://|#)([^)\s]+)\)', text):   # relative links resolve
                 self.assertTrue(os.path.exists(os.path.join(ROOT, target)), '%s -> %s' % (name, target))
@@ -518,9 +551,10 @@ class TestReadmesAndAssets(unittest.TestCase):
 
     def test_english_readme_has_the_headline_claims_and_both_usages(self):
         text = read('README.md')
-        self.assertIn('807 open-source design Skills tested side-by-side', text)
-        self.assertIn('780 curated cards', text)
-        self.assertIn('27 publicly excluded', text)
+        n = stats()
+        self.assertIn('%d open-source design Skills tested side-by-side' % n['tested'], text)
+        self.assertIn('%d curated cards' % n['usable'], text)
+        self.assertIn('%d publicly excluded' % n['excluded'], text)
         self.assertIn("Describe what you're building", text)
         self.assertIn('Point it at your current repo', text)
         self.assertIn('Built by', text)
@@ -555,13 +589,14 @@ class TestLiveDataContract(unittest.TestCase):
 
     def test_pack_shape(self):
         cards = [n for n in self.names if re.fullmatch(r'cards/[^/]+\.md', n)]
-        self.assertEqual(len(cards), 780)
+        n = stats()                                             # live pack and committed numbers move together
+        self.assertEqual(len(cards), n['usable'])
         rows = self.tar.extractfile('index.tsv').read().decode('utf-8').splitlines()
         self.assertEqual(rows[0].split('\t')[:7], ['slug', 'tier', 'cat', 'stars', 'compare', 'stack', 'summary'])
-        self.assertEqual(len(rows) - 1, 780)
+        self.assertEqual(len(rows) - 1, n['usable'])
         self.assertEqual({r.split('\t')[0] for r in rows[1:]}, {n[6:-3] for n in cards})
         excluded = self.tar.extractfile('excluded.md').read().decode('utf-8')
-        self.assertEqual(len(re.findall(r'(?m)^## ', excluded)), 27)
+        self.assertEqual(len(re.findall(r'(?m)^## ', excluded)), n['excluded'])
         for n in self.names:                                    # nothing escapes the cache folder
             self.assertFalse(n.startswith(('/', '..')) or '/../' in n, n)
 
