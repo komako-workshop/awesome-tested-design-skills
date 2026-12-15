@@ -1098,7 +1098,7 @@ python3 scripts/generate_readme.py            # 用线上目录重新生成两�
 python3 -m unittest discover -s tests         # 离线单测
 ```
 
-发现我们还没测的 Skill，或者某条结论过时了？欢迎[提 issue](https://github.com/komako-workshop/awesome-tested-design-skills/issues)。
+自己写了或发现了我们还没测的设计 Skill？欢迎[提交 Skill 加入每日实测](https://github.com/komako-workshop/awesome-tested-design-skills/issues/new?template=submit-skill.yml)，或者[提 issue](https://github.com/komako-workshop/awesome-tested-design-skills/issues) 反馈过时结论。
 
 ## 许可
 

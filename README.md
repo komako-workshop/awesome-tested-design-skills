@@ -1098,7 +1098,7 @@ python3 scripts/generate_readme.py            # rebuild both READMEs from the li
 python3 -m unittest discover -s tests         # offline unit tests
 ```
 
-Spotted a Skill we have not tested, or a verdict that looks out of date? [Open an issue](https://github.com/komako-workshop/awesome-tested-design-skills/issues).
+Built or spotted a design Skill we have not tested yet? [Submit a Skill for daily testing](https://github.com/komako-workshop/awesome-tested-design-skills/issues/new?template=submit-skill.yml), or [open an issue](https://github.com/komako-workshop/awesome-tested-design-skills/issues) if a verdict looks out of date.
 
 ## License
 

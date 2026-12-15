@@ -1,0 +1,49 @@
+name: Submit a Design Skill for Testing
+description: Nominate an open-source AI design Skill (UI, motion, 3D, video, slides, diagrams, posters) for side-by-side with vs. without testing.
+title: "[Submit Skill] "
+labels: ["skill-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for nominating an open-source design Skill! Our daily pipeline runs each accepted Skill **with vs. without** on the same brief and publishes the real output comparison on [stringers.io/en/skills](https://stringers.io/en/skills/) and this list.
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub Repository URL
+      description: Public GitHub repository containing a `SKILL.md`, `skills/`, plugin, or runnable design workflow.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Primary Category
+      options:
+        - UI & Web
+        - Scroll & Motion
+        - 3D & WebGL
+        - Video & Remotion
+        - Slides & Decks
+        - Diagrams & Infographics
+        - Brand & Posters
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: pitch
+    attributes:
+      label: What does this Skill do best?
+      description: 1–2 sentences on the best brief or use case to test it on.
+      placeholder: e.g. Generates interactive Three.js product heroes with studio lighting and clean camera choreography.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Quick Check
+      options:
+        - label: Public open-source repository (not a paywalled-only link or pure awesome link list without a runnable Skill/workflow)
+          required: true
+        - label: I checked that it is not already listed in this repo or the excluded list
+          required: false

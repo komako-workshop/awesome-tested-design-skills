@@ -725,9 +725,11 @@ def render_readme(lang, entries, records, stats, today):
           'python3 scripts/generate_readme.py            # 用线上目录重新生成两份 README\n'
           'python3 -m unittest discover -s tests         # 离线单测\n'
           '```\n'))
-    add(T('Spotted a Skill we have not tested, or a verdict that looks out of date? '
-          '[Open an issue](https://github.com/%s/issues).\n' % REPO,
-          '发现我们还没测的 Skill，或者某条结论过时了？欢迎[提 issue](https://github.com/%s/issues)。\n' % REPO))
+    add(T('Built or spotted a design Skill we have not tested yet? '
+          '[Submit a Skill for daily testing](https://github.com/%s/issues/new?template=submit-skill.yml), '
+          'or [open an issue](https://github.com/%s/issues) if a verdict looks out of date.\n' % (REPO, REPO),
+          '自己写了或发现了我们还没测的设计 Skill？欢迎[提交 Skill 加入每日实测](https://github.com/%s/issues/new?template=submit-skill.yml)，'
+          '或者[提 issue](https://github.com/%s/issues) 反馈过时结论。\n' % (REPO, REPO)))
 
     # License / footer
     add(T('## License\n', '## 许可\n'))
