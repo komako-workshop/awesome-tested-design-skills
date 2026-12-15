@@ -411,7 +411,12 @@ def name_cell(entry, lang):
 
 
 def preview_cell(entry, lang):
-    return '[▶ Preview](%s)' % preview_url(entry, lang) if lang == 'en' else '[▶ 预览](%s)' % preview_url(entry, lang)
+    """`&nbsp;` keeps the label on one line in GitHub's narrow last column."""
+    return '[▶&nbsp;%s](%s)' % ('Preview' if lang == 'en' else '预览', preview_url(entry, lang))
+
+
+def nowrap_date(date):
+    return date.replace('-', '&#8209;')   # non-breaking hyphens: the date column never wraps
 
 
 def plural(count, noun):
@@ -593,7 +598,7 @@ def render_readme(lang, entries, records, stats, today):
     for date, e in latest['rows']:
         add('| %s%s | %s | %s | %s | %s | %s |' % (
             '⭐ ' if e['status'] == 'worth' else '', name_cell(e, lang), title[e['category']], stars(e['stars']),
-            cell(e['takeaway'][(lang, 'featured')]), preview_cell(e, lang), date))
+            cell(e['takeaway'][(lang, 'featured')]), preview_cell(e, lang), nowrap_date(date)))
     add('')
     add(T('<sub>⭐ = made the Worth Installing list. The rest are situational: usable, but only for the right brief.</sub>\n',
           '<sub>⭐ = 进入「值得装」榜单；其余为看场景备选：能用，但要对上合适的需求。</sub>\n'))

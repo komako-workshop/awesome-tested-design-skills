@@ -25,13 +25,13 @@ SYNC = os.path.join(ROOT, 'scripts', 'sync_daily.sh')
 REPO = 'komako-workshop/awesome-tested-design-skills'
 BASE = {'README.md': 'https://stringers.io/en/skills/', 'README.zh-CN.md': 'https://stringers.io/skills/'}
 READMES = tuple(BASE)
-PREVIEW_LABEL = {'README.md': '▶ Preview', 'README.zh-CN.md': '▶ 预览'}
+PREVIEW_LABEL = {'README.md': '▶&nbsp;Preview', 'README.zh-CN.md': '▶&nbsp;预览'}   # renders as "▶ Preview", never wraps
 SECTIONS = ('latest-additions', 'worth-installing', 'full-catalog', 'publicly-excluded', 'built-in-agent-skill', 'methodology')
 CATEGORY_KEYS = ('ui-web', 'scroll-motion', '3d-webgl', 'video-remotion', 'slides-decks', 'diagrams-infographics',
                  'brand-posters', 'other')
 # Han ideographs, kana and CJK-only punctuation: none of it may reach the English README.
 CJK = re.compile(r'[⺀-⿟　-ヿ㐀-䶿一-鿿豈-﫿＀-￯]')
-PREVIEW_LINK = re.compile(r'\[(▶ [^\]]+)\]\(([^)\s]+)\)')
+PREVIEW_LINK = re.compile(r'\[(▶&nbsp;[^\]]+)\]\(([^)\s]+)\)')
 PREVIEW_URL = re.compile(r'^https://stringers\.io/(en/)?skills/#(compare|s)=([a-z0-9][a-z0-9._-]*)$')
 IMAGE_HOSTS = ('https://img.shields.io/badge/', 'https://awesome.re/badge.svg',
                'https://github.com/%s/actions/workflows/ci.yml/badge.svg' % REPO)
@@ -212,9 +212,9 @@ class TestCommittedReadmes(unittest.TestCase):
             for row in rows:
                 slug = preview_slugs(row)[0]
                 self.assertIn(self.live[slug]['status'], ('worth', 'usable'), slug)
-                self.assertTrue(row.rstrip().endswith('| %s |' % self.live[slug]['first_seen']), row)
+                self.assertTrue(row.replace('&#8209;', '-').endswith('| %s |' % self.live[slug]['first_seen']), row)
                 self.assertEqual(row.startswith('| ⭐ '), self.live[slug]['status'] == 'worth', row)
-            self.assertIn('| %s |' % newest, rows[0], name)
+            self.assertIn('| %s |' % newest, rows[0].replace('&#8209;', '-'), name)
 
     def test_preview_links_are_well_formed_deep_links(self):
         for name, text in self.text.items():
@@ -233,7 +233,7 @@ class TestCommittedReadmes(unittest.TestCase):
             self.assertLessEqual(len(paired), self.stats['comparisons'], name)
             self.assertGreater(len(paired), 0, name)
             # every "▶" on the page is one of these links: no half-built row slips through
-            self.assertEqual(text.count('[▶ '), len(links), name)
+            self.assertEqual(text.count('[▶'), len(links), name)
 
     def test_no_temporary_or_foreign_stringers_urls(self):
         for name, text in self.text.items():
@@ -538,9 +538,9 @@ class TestGeneratorEndToEnd(unittest.TestCase):
         self.assertIn('**11 open-source design Skills tested side-by-side**', en)
         self.assertIn('**9 curated cards** · **6 worth installing** · **8 with/without comparisons** · **2 publicly excluded**', en)
         self.assertIn('| [Skill alpha-ui](https://github.com/owner/alpha-ui) | 52.0k | MIT | With alpha-ui installed the page looks '
-                      'clearly better than the bare model. | [▶ Preview](https://stringers.io/en/skills/#compare=alpha-ui) |', en)
+                      'clearly better than the bare model. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=alpha-ui) |', en)
         self.assertIn('| [技能 alpha-ui](https://github.com/owner/alpha-ui) | 52.0k | MIT | 装上 alpha-ui 之后页面明显比裸模型好看 | '
-                      '[▶ 预览](https://stringers.io/skills/#compare=alpha-ui) |', zh)
+                      '[▶&nbsp;预览](https://stringers.io/skills/#compare=alpha-ui) |', zh)
         self.assertIsNone(CJK.search(en))
         self.assertNotIn(self.site.url, en + zh + self.out('data/catalog.json'))       # only public links are written
 
@@ -627,7 +627,7 @@ class TestGeneratorEndToEnd(unittest.TestCase):
         self.assertIn('**1 Skill passed testing and joined the list with the 2026-01-11 update.**', latest)
         rows = [r for r in table_rows(latest) if PREVIEW_LINK.search(r)]
         self.assertTrue(rows[0].startswith('| ⭐ [Skill fresh-motion](https://github.com/owner/fresh-motion) | Scroll & Motion | 3 |'), rows[0])
-        self.assertTrue(rows[0].endswith('| 2026-01-11 |'))
+        self.assertTrue(rows[0].endswith('| 2026&#8209;01&#8209;11 |'))
         self.assertEqual(preview_slugs(latest)[:3], ['fresh-motion', 'poster-lab', 'odd-one'])   # older batches fill the block
         self.assertIn('**12 open-source design Skills tested side-by-side**', en)
         self.assertIn('Catalog last updated **2026-01-11**', en)
@@ -686,9 +686,9 @@ class TestGeneratorEndToEnd(unittest.TestCase):
         self.site.publish(self.skills, self.mined, '2026-01-10T08:00:00Z', 'aaaaaa01')
         self.generate()
         en, zh = self.out('README.md'), self.out('README.zh-CN.md')
-        self.assertRegex(en, r'\| 100 \| — \| [^|]+\| \[▶ Preview\]\([^)]*=no-license\)')
-        self.assertRegex(en, r'\| 100 \| Custom \| [^|]+\| \[▶ Preview\]\([^)]*=odd-license\)')
-        self.assertRegex(zh, r'\| 100 \| 自定义 \| [^|]+\| \[▶ 预览\]\([^)]*=odd-license\)')
+        self.assertRegex(en, r'\| 100 \| — \| [^|]+\| \[▶&nbsp;Preview\]\([^)]*=no-license\)')
+        self.assertRegex(en, r'\| 100 \| Custom \| [^|]+\| \[▶&nbsp;Preview\]\([^)]*=odd-license\)')
+        self.assertRegex(zh, r'\| 100 \| 自定义 \| [^|]+\| \[▶&nbsp;预览\]\([^)]*=odd-license\)')
 
     def refuse(self, expected, *args):
         before = self.snapshot()
