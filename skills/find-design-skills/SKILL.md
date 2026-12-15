@@ -64,9 +64,9 @@ Output columns: `slug tier cat stars compare stack summary`, already sorted S→
 - `Stack`: must match the user's stack — **a mismatch is out, even with a disclaimer**. `web-any` / `mobile-any` means a pure spec or prompt-style Skill with no framework lock-in. Do not recommend Vue- / Swift- / Flutter-only Skills to a React project, or React component libraries to a SwiftUI project.
 - `License`: only when the user **explicitly asks for commercial use or a license requirement**, keep MIT / Apache-2.0 / ISC / BSD / CC0 / CC-BY and drop `非商用/需授权`, `自定义协议`, `未检出`, and GPL / AGPL. When the user did not mention licensing, do not drop for it — state the license honestly in the caveat instead.
 - `Flags`: do `需自备 API` (needs the user's own paid third-party API account), `需付费生成素材` (paid asset generation), `需本地 Blender/GPU`, `限 macOS`, or `需点名调用` (must be invoked by name) conflict with the user's conditions? (When they want free / local CPU / no paid service, drop the first three outright.)
-- `## Avoid`: drop the card if any line describes the user's scenario; only a matching `## Best for` line counts as a fit.
+- `## Avoid` & `Verdict`: drop the card if any line describes the user's scenario, or if testing found a hard blocker (broken CLI, missing files, or explicitly "not worth it" for the user's brief); only a matching `## Best for` line counts as a fit.
 
-**3c. Curate and rank (you decide how many — never pad)**: there is no fixed count. Recommend exactly as many as survive verification and truly fit. A wide brief (big theme, several viable routes) naturally yields more; a narrow one (stack or constraints pinned tight) yields fewer — usually 5–8, and the board shows 12 at most. If only 3–4 qualify, give 3–4 and say so; never add an off-target Skill to fill a quota. If the user asks for a specific number, follow it.
+**3c. Curate and rank (tight and sharp — never pad)**: aim for **3–5 high-conviction picks** (up to 6 only when the user asks for several distinct mediums; never pad to hit a number, and the board shows 12 at most). If only 2–3 genuinely fit, give 2–3 and say so; never add an off-target or self-contradictory Skill (e.g. one whose own caveat says it is broken or not worth it for this brief). If the user asks for a specific number, follow it.
 
 Ranking: prefer `Tier: S`, then `A`; `B` only when it is clearly the better fit (fit always outranks Tier). For motion, prefer cards with `Compare: gpu60` (the board plays a 60fps recording). When candidates are otherwise close, prefer Skills built around one job (a vertical toolchain or workflow) and Skills that teach a strong method over generic style templates. The first 2–3 are the headline picks; the rest should be alternatives on a different style or route, not a row of look-alikes — and tell the user not to install several look-alike style templates at once: pick one, preview it, then decide. When the user lists several needs (e.g. "voiceover + sound effects", "diagrams + slides"), every one needs a candidate covering it; if nothing qualifies, state that gap plainly.
 
@@ -113,14 +113,14 @@ print(url)
 PY
 ```
 
-On `MISSING`, delete that slug (and its reason) and rerun; on a count or length error, fix the text — repeat until the link prints. **Use the printed link exactly as is: do not edit a single character, truncate it, or wrap it.** (No `python3` on the machine? Build the same string with `node` and `encodeURIComponent`, segment by segment, after checking each `cards/<slug>.md` exists.)
+On `MISSING`, delete that slug (and its reason) and rerun; on a count or length error, fix the text — repeat until the link prints. **Keep the printed URL character-for-character intact (never edit or truncate a single character), and wrap it inside a clean Markdown link** so a 1,500+ character raw URL never floods the user's terminal. (No `python3` on the machine? Build the same string with `node` and `encodeURIComponent`, segment by segment, after checking each `cards/<slug>.md` exists.)
 
 Then reply in this shape (in the user's language; **the first line is the content itself — no "let me put this together" / "I've built the board" preamble**):
 
 1. (Only when the tool the user named is on the excluded list) an opening paragraph advising against it: why testing says it is not worth installing.
-2. **Comparison link**: the full link generated above, alone on its own line, before the list.
-3. A numbered list, one entry per pick (`1.` `2.` …), one line each: **Name** (`slug` · Tier · stars · License) — the one-line reason (the same line you put in `W`); **Caveat / 避坑**: one tested warning from the card's `## Avoid` / `Flags`.
-4. A closing hint: open the link to watch the 60fps motion recordings and the left-without / right-with comparisons; when one looks right, click "Copy for AI" (Chinese page: 「复制发给 AI」) on its card, or reply with its number to get its install line and setup notes.
+2. **One-line bottom line** (same substance as `S`): which 1 pick to try first and how to choose among the rest.
+3. A numbered list, one entry per pick (`1.` `2.` …), one concise line each: **Name** (`slug` · Tier · stars · License) — the one-line reason (the same line you put in `W`); **Caveat / 避坑**: one tested warning from the card's `## Avoid` / `Flags`.
+4. **Comparison board link + closing hint** (at the end of the reply, wrapped as a Markdown link — never dump a bare raw URL): `[Open side-by-side comparison board →](<exact URL>)` (Chinese: `[打开装 vs 不装视频对比看板 →](<exact URL>)`), plus a 1-line hint to watch the real before/after recordings and click "Copy for AI" (「复制发给 AI」) on the card they like, or reply with its number for the install command.
 
 Hard rules:
 
