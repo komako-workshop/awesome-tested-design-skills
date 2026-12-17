@@ -9,8 +9,8 @@ Every open-source design Skill below was run on the same brief **with vs. withou
 preview real outputs & side-by-side videos before installing. Updated automatically every day.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![880+ tested · updated daily](https://img.shields.io/badge/880%2B%20tested-updated%20daily-141413.svg)](https://stringers.io/en/skills/)
-[![839 with vs. without comparisons](https://img.shields.io/badge/839-with%20vs.%20without%20comparisons-2e9f6b.svg)](https://stringers.io/en/skills/)
+[![881+ tested · updated daily](https://img.shields.io/badge/881%2B%20tested-updated%20daily-141413.svg)](https://stringers.io/en/skills/)
+[![840 with vs. without comparisons](https://img.shields.io/badge/840-with%20vs.%20without%20comparisons-2e9f6b.svg)](https://stringers.io/en/skills/)
 [![31 publicly excluded](https://img.shields.io/badge/31-publicly%20excluded-c0392b.svg)](#publicly-excluded)
 [![CI](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2e9f6b.svg)](LICENSE)
@@ -25,7 +25,7 @@ preview real outputs & side-by-side videos before installing. Updated automatica
 
 <p align="center"><sub>Real captures from the test library. Same brief, same model — the only difference is the Skill.</sub></p>
 
-**880 open-source design Skills tested side-by-side** (with vs. without on the same brief) · **849 curated cards** · **218 worth installing** · **839 with/without comparisons** · **31 publicly excluded**
+**881 open-source design Skills tested side-by-side** (with vs. without on the same brief) · **850 curated cards** · **218 worth installing** · **840 with/without comparisons** · **31 publicly excluded**
 
 Catalog last updated **2026-12-17**. Every `▶ Preview` link opens that Skill's side-by-side comparison on [stringers.io/en/skills](https://stringers.io/en/skills/) — free, no login.
 
@@ -61,7 +61,7 @@ Look at my current project's stack and pick a few design skills for de-AI-ing th
   - [Slides & Decks](#worth-slides-decks) (19)
   - [Diagrams & Infographics](#worth-diagrams-infographics) (17)
   - [Brand & Posters](#worth-brand-posters) (29)
-- [📦 Full Catalog](#full-catalog) — the other 631 usable Skills
+- [📦 Full Catalog](#full-catalog) — the other 632 usable Skills
 - [🚫 Publicly Excluded](#publicly-excluded) — 31 tested duds
 - [🤖 Built-in Agent Skill](#built-in-agent-skill)
 - [🔬 Methodology & Daily Auto-Updates](#methodology)
@@ -70,7 +70,7 @@ Look at my current project's stack and pick a few design skills for de-AI-ing th
 
 ## 🔥 Latest Additions
 
-**24 Skills passed testing and joined the list with the 2026-12-17 update.** The highlights are below; the other 12 are in the lists further down. The same batch also sent 1 project to the [excluded list](#publicly-excluded).
+**25 Skills passed testing and joined the list with the 2026-12-17 update.** The highlights are below; the other 13 are in the lists further down. The same batch also sent 1 project to the [excluded list](#publicly-excluded).
 
 | Name | Category | Stars | Tested takeaway | Preview | Added |
 | --- | --- | ---: | --- | --- | --- |
@@ -396,7 +396,7 @@ Logos, brand kits, posters, covers, illustrations, icons, social cards.
 
 ## 📦 Full Catalog
 
-The other **631** usable Skills. Each one works, but only for the right brief or with a caveat — the takeaway says which. Together with the 218 above, that is all **849** tested cards. Click a category to expand it.
+The other **632** usable Skills. Each one works, but only for the right brief or with a caveat — the takeaway says which. Together with the 218 above, that is all **850** tested cards. Click a category to expand it.
 
 <details>
 <summary><b>UI &amp; Web</b> · 156 more</summary>
@@ -739,7 +739,7 @@ The other **631** usable Skills. Each one works, but only for the right brief or
 </details>
 
 <details>
-<summary><b>Video &amp; Remotion</b> · 145 more</summary>
+<summary><b>Video &amp; Remotion</b> · 146 more</summary>
 
 | Name | Stars | License | Tested takeaway | Preview |
 | --- | ---: | --- | --- | --- |
@@ -866,6 +866,7 @@ The other **631** usable Skills. Each one works, but only for the right brief or
 | [functional-emotions-video](https://github.com/ledbetterljoshua/functional-emotions-video) | 84 | MIT | The original is a polished music video in dark, brushstroke oil painting with glowing firelight. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=functional-emotions-video) |
 | [VideoZero Skills (Motion Canvas)](https://github.com/VideoZero/skills) | 80 | Apache-2.0 | Installing it doesn't make Motion Canvas animations look better; with the same model, output is nearly identical with or without… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=videozero-skills) |
 | [xiaolin-explainer-packaging](https://github.com/howoneai/xiaolin-explainer-packaging) | 78 | Custom | For Chinese finance and explainer talking-head videos, the output's materials, camera work, and pacing are clearly a notch above… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=xiaolin-explainer-packaging) |
+| [CutVoke (cutvoke-editor)](https://github.com/frankShan001/CutVoke) | 75 | MIT | A model with CutVoke installed produced a more restrained vertical recap with more considered typography, and it checked preview… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=cutvoke) |
 | [Documentary Collage Motion Studio](https://github.com/99phx/documentary-collage-motion) | 74 | MIT | It does turn the output from a "moving PPT" into a paper documentary with a strong editing feel, but the asset texture does not… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=documentary-collage-motion) |
 | [History Bio Reel](https://github.com/10291124jcjc-dotcom/history-bio-reel-skill) | 64 | MIT | For batch-making second-person history mid-length videos in the "Three Takes a Day" style, it is a stable pipeline: swap in a… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=history-bio-reel) |
 | [gbro-collage-info](https://github.com/pyang5166/gbro-collage-info) | 58 | MIT | Install it if you want a whole series of talking-head infographics that feel consistent, restrained and magazine-like, with room… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=gbro-collage-info) |

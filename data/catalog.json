@@ -4,16 +4,16 @@
   "source": {
     "gallery_en": "https://stringers.io/en/skills/",
     "gallery_zh": "https://stringers.io/skills/",
-    "catalog_en": "catalog-en.ad4d75c5.js",
-    "catalog_zh": "catalog-zh.7309af3a.js",
+    "catalog_en": "catalog-en.31cdb826.js",
+    "catalog_zh": "catalog-zh.abb50212.js",
     "app": "app.1e747b49.js",
     "updated_at": "2026-12-17"
   },
   "stats": {
-    "tested": 880,
-    "usable": 849,
+    "tested": 881,
+    "usable": 850,
     "worth_installing": 218,
-    "comparisons": 839,
+    "comparisons": 840,
     "excluded": 31
   },
   "skills": {
@@ -209,6 +209,7 @@
     "creatorem-ui": {"category": "ui-web", "first_seen": "2026-12-11", "status": "usable"},
     "crucible": {"category": "3d-webgl", "first_seen": "2026-12-11", "status": "usable"},
     "cult-ui": {"category": "ui-web", "first_seen": "2026-12-11", "status": "usable"},
+    "cutvoke": {"category": "video-remotion", "first_seen": "2026-12-17", "status": "usable"},
     "cy-carousel-skill": {"category": "brand-posters", "first_seen": "2026-12-11", "status": "usable"},
     "cyber-ocean": {"category": "3d-webgl", "first_seen": "2026-12-11", "status": "excluded"},
     "cyberppt": {"category": "slides-decks", "first_seen": "2026-12-11", "status": "usable"},

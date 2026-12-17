@@ -9,8 +9,8 @@
 先看真实成品和左右对比视频，再决定装不装。每天自动更新。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![880+ 项实测 · 每日更新](https://img.shields.io/badge/880%2B%20tested-updated%20daily-141413.svg)](https://stringers.io/skills/)
-[![839 组装与不装对比](https://img.shields.io/badge/839-with%20vs.%20without%20comparisons-2e9f6b.svg)](https://stringers.io/skills/)
+[![881+ 项实测 · 每日更新](https://img.shields.io/badge/881%2B%20tested-updated%20daily-141413.svg)](https://stringers.io/skills/)
+[![840 组装与不装对比](https://img.shields.io/badge/840-with%20vs.%20without%20comparisons-2e9f6b.svg)](https://stringers.io/skills/)
 [![31 项公开排雷](https://img.shields.io/badge/31-publicly%20excluded-c0392b.svg)](#publicly-excluded)
 [![CI](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2e9f6b.svg)](LICENSE)
@@ -25,7 +25,7 @@
 
 <p align="center"><sub>实测库里的真实截图。同一份需求、同一个模型，唯一的变量是装没装这个 Skill。</sub></p>
 
-**880 个开源设计 Skill 同题实测**（装与不装各跑一遍）· **849 张可用卡片** · **218 项值得装** · **839 组装与不装对比** · **31 项公开排雷**
+**881 个开源设计 Skill 同题实测**（装与不装各跑一遍）· **850 张可用卡片** · **218 项值得装** · **840 组装与不装对比** · **31 项公开排雷**
 
 榜单数据更新于 **2026-12-17**。每一行的「▶ 预览」都直接打开该 Skill 在 [stringers.io/skills](https://stringers.io/skills/) 上的左右对比，免费、不用登录。
 
@@ -61,7 +61,7 @@ npx skills add komako-workshop/awesome-tested-design-skills
   - [幻灯片与演示](#worth-slides-decks) (19)
   - [图表与信息图](#worth-diagrams-infographics) (17)
   - [品牌与海报](#worth-brand-posters) (29)
-- [📦 完整目录](#full-catalog) —— 其余 631 项备选可用
+- [📦 完整目录](#full-catalog) —— 其余 632 项备选可用
 - [🚫 公开排雷](#publicly-excluded) —— 31 项实测不推荐
 - [🤖 内置 Agent Skill](#built-in-agent-skill)
 - [🔬 实测方法与每日自动更新](#methodology)
@@ -70,7 +70,7 @@ npx skills add komako-workshop/awesome-tested-design-skills
 
 ## 🔥 最近新测上榜
 
-**2026-12-17 这一批新增了 24 个通过实测的 Skill**。下面是其中的亮点，其余 12 项见下方各榜单。同一批里还有 1 个项目进了[排雷名单](#publicly-excluded)。
+**2026-12-17 这一批新增了 25 个通过实测的 Skill**。下面是其中的亮点，其余 13 项见下方各榜单。同一批里还有 1 个项目进了[排雷名单](#publicly-excluded)。
 
 | 名称 | 品类 | Star | 一句话实测结论 | 预览 | 入库 |
 | --- | --- | ---: | --- | --- | --- |
@@ -396,7 +396,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 
 ## 📦 完整目录
 
-其余 **631** 项备选可用：都能用，但要对上场景或带着附加条件，一句话结论里写明了。加上上面的 218 项，就是全部 **849** 张实测卡片。点开品类即可展开。
+其余 **632** 项备选可用：都能用，但要对上场景或带着附加条件，一句话结论里写明了。加上上面的 218 项，就是全部 **850** 张实测卡片。点开品类即可展开。
 
 <details>
 <summary><b>界面与网页</b> · 另有 156 项</summary>
@@ -739,7 +739,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 </details>
 
 <details>
-<summary><b>视频与 Remotion</b> · 另有 145 项</summary>
+<summary><b>视频与 Remotion</b> · 另有 146 项</summary>
 
 | 名称 | Star | 协议 | 一句话实测结论 | 预览 |
 | --- | ---: | --- | --- | --- |
@@ -866,6 +866,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 | [functional-emotions-video](https://github.com/ledbetterljoshua/functional-emotions-video) | 84 | MIT | 原作是暗夜笔触油画 + 发光火光的高级 MV | [▶&nbsp;预览](https://stringers.io/skills/#compare=functional-emotions-video) |
 | [VideoZero Skills (Motion Canvas)](https://github.com/VideoZero/skills) | 80 | Apache-2.0 | 装上它不会让 Motion Canvas 动画更好看，同模型装不装出片几乎一样 | [▶&nbsp;预览](https://stringers.io/skills/#compare=videozero-skills) |
 | [xiaolin-explainer-packaging](https://github.com/howoneai/xiaolin-explainer-packaging) | 78 | 自定义 | 做中文财经/科普口播时，成片的材质、镜头和节奏明显比同模型裸写高一档 | [▶&nbsp;预览](https://stringers.io/skills/#compare=xiaolin-explainer-packaging) |
+| [CutVoke (cutvoke-editor)](https://github.com/frankShan001/CutVoke) | 75 | MIT | 装了 CutVoke 的模型剪出的竖屏回顾片更克制、字体更讲究，还会自己看预览帧修正文字裁切 | [▶&nbsp;预览](https://stringers.io/skills/#compare=cutvoke) |
 | [Documentary Collage Motion Studio](https://github.com/99phx/documentary-collage-motion) | 74 | MIT | 它确实能把画面从「动态 PPT」变成剪辑感很强的纸本纪录片，但素材质感上不去，做一支要多花约 4 倍时间。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=documentary-collage-motion) |
 | [History Bio Reel](https://github.com/10291124jcjc-dotcom/history-bio-reel-skill) | 64 | MIT | 想批量做「每天懂三下」式第二人称历史中视频，它是稳定的流水线：换一份 JSON，约 4 分钟出 1080p30… | [▶&nbsp;预览](https://stringers.io/skills/#compare=history-bio-reel) |
 | [gbro-collage-info](https://github.com/pyang5166/gbro-collage-info) | 58 | MIT | 想要整期口播信息图统一、克制、有杂志感且给字幕留位就装它，出片稳、不编数据 | [▶&nbsp;预览](https://stringers.io/skills/#compare=gbro-collage-info) |

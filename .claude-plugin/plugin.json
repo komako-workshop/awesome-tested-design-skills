@@ -2,7 +2,7 @@
   "name": "find-design-skills",
   "displayName": "Find Design Skills",
   "version": "1.0.0",
-  "description": "Find, compare & shortlist 880 tested open-source design Skills (UI, landing pages, dashboards, motion, 3D, video, slides, diagrams) for Claude Code, Cursor & Codex. The built-in Skill of the Awesome Tested Design Skills list: returns a verified shortlist plus a side-by-side with/without comparison link. Free, zero login, advisor only: never installs a Skill or edits code.",
+  "description": "Find, compare & shortlist 881 tested open-source design Skills (UI, landing pages, dashboards, motion, 3D, video, slides, diagrams) for Claude Code, Cursor & Codex. The built-in Skill of the Awesome Tested Design Skills list: returns a verified shortlist plus a side-by-side with/without comparison link. Free, zero login, advisor only: never installs a Skill or edits code.",
   "author": { "name": "stringers.io", "url": "https://stringers.io/en/skills/" },
   "homepage": "https://stringers.io/en/skills/",
   "repository": "https://github.com/komako-workshop/awesome-tested-design-skills",
