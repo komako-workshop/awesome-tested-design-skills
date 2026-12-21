@@ -1,6 +1,6 @@
 {
   "name": "find-design-skills",
-  "description": "Awesome Tested Design Skills: a daily-updated list of open-source design Skills tested with vs. without on the same brief, plus a single-purpose Skill that finds, compares & shortlists 953 tested open-source design Skills with side-by-side previews.",
+  "description": "Awesome Tested Design Skills: a daily-updated list of open-source design Skills tested with vs. without on the same brief, plus a single-purpose Skill that finds, compares & shortlists 978 tested open-source design Skills with side-by-side previews.",
   "owner": {
     "name": "komako-workshop"
   },
@@ -9,7 +9,7 @@
       "name": "find-design-skills",
       "source": "./",
       "version": "1.0.0",
-      "description": "Find, compare & shortlist 953 tested open-source design Skills (UI, landing pages, dashboards, motion, 3D, video, slides, diagrams). Returns a verified shortlist plus a side-by-side with/without comparison link. Free, zero login, advisor only."
+      "description": "Find, compare & shortlist 978 tested open-source design Skills (UI, landing pages, dashboards, motion, 3D, video, slides, diagrams). Returns a verified shortlist plus a side-by-side with/without comparison link. Free, zero login, advisor only."
     }
   ]
 }
