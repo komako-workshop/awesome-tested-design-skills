@@ -4,16 +4,16 @@
   "source": {
     "gallery_en": "https://stringers.io/en/skills/",
     "gallery_zh": "https://stringers.io/skills/",
-    "catalog_en": "catalog-en.949f9388.js",
-    "catalog_zh": "catalog-zh.4f7581be.js",
+    "catalog_en": "catalog-en.356a1b99.js",
+    "catalog_zh": "catalog-zh.6dbe58ec.js",
     "app": "app.6a91c1e9.js",
     "updated_at": "2026-12-22"
   },
   "stats": {
-    "tested": 1003,
-    "usable": 969,
+    "tested": 1004,
+    "usable": 970,
     "worth_installing": 237,
-    "comparisons": 959,
+    "comparisons": 960,
     "excluded": 34
   },
   "skills": {
@@ -264,6 +264,7 @@
     "depthsmith-3d-scroll": {"category": "3d-webgl", "first_seen": "2026-12-14", "status": "usable"},
     "design-agent": {"category": "ui-web", "first_seen": "2026-12-11", "status": "usable"},
     "design-buddy": {"category": "other", "first_seen": "2026-12-11", "status": "usable"},
+    "design-details-skill": {"category": "ui-web", "first_seen": "2026-12-22", "status": "usable"},
     "design-diversity": {"category": "slides-decks", "first_seen": "2026-12-11", "status": "usable"},
     "design-dna": {"category": "ui-web", "first_seen": "2026-12-11", "status": "usable"},
     "design-evals": {"category": "ui-web", "first_seen": "2026-12-19", "status": "usable"},

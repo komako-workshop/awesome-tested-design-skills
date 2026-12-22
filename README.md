@@ -9,8 +9,8 @@ Every open-source design Skill below was run on the same brief **with vs. withou
 preview real outputs & side-by-side videos before installing. Updated automatically every day.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![1003+ tested · updated daily](https://img.shields.io/badge/1003%2B%20tested-updated%20daily-141413.svg)](https://stringers.io/en/skills/)
-[![959 with vs. without comparisons](https://img.shields.io/badge/959-with%20vs.%20without%20comparisons-2e9f6b.svg)](https://stringers.io/en/skills/)
+[![1004+ tested · updated daily](https://img.shields.io/badge/1004%2B%20tested-updated%20daily-141413.svg)](https://stringers.io/en/skills/)
+[![960 with vs. without comparisons](https://img.shields.io/badge/960-with%20vs.%20without%20comparisons-2e9f6b.svg)](https://stringers.io/en/skills/)
 [![34 publicly excluded](https://img.shields.io/badge/34-publicly%20excluded-c0392b.svg)](#publicly-excluded)
 [![CI](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2e9f6b.svg)](LICENSE)
@@ -25,7 +25,7 @@ preview real outputs & side-by-side videos before installing. Updated automatica
 
 <p align="center"><sub>Real captures from the test library. Same brief, same model — the only difference is the Skill.</sub></p>
 
-**1003 open-source design Skills tested side-by-side** (with vs. without on the same brief) · **969 curated cards** · **237 worth installing** · **959 with/without comparisons** · **34 publicly excluded**
+**1004 open-source design Skills tested side-by-side** (with vs. without on the same brief) · **970 curated cards** · **237 worth installing** · **960 with/without comparisons** · **34 publicly excluded**
 
 Catalog last updated **2026-12-22**. Every `▶ Preview` link opens that Skill's side-by-side comparison on [stringers.io/en/skills](https://stringers.io/en/skills/) — free, no login.
 
@@ -61,7 +61,7 @@ Look at my current project's stack and pick a few design skills for de-AI-ing th
   - [Slides & Decks](#worth-slides-decks) (19)
   - [Diagrams & Infographics](#worth-diagrams-infographics) (19)
   - [Brand & Posters](#worth-brand-posters) (29)
-- [📦 Full Catalog](#full-catalog) — the other 732 usable Skills
+- [📦 Full Catalog](#full-catalog) — the other 733 usable Skills
 - [🚫 Publicly Excluded](#publicly-excluded) — 34 tested duds
 - [🤖 Built-in Agent Skill](#built-in-agent-skill)
 - [🔬 Methodology & Daily Auto-Updates](#methodology)
@@ -70,7 +70,7 @@ Look at my current project's stack and pick a few design skills for de-AI-ing th
 
 ## 🔥 Latest Additions
 
-**24 Skills passed testing and joined the list with the 2026-12-22 update.** The highlights are below; the other 12 are in the lists further down. The same batch also sent 1 project to the [excluded list](#publicly-excluded).
+**25 Skills passed testing and joined the list with the 2026-12-22 update.** The highlights are below; the other 13 are in the lists further down. The same batch also sent 1 project to the [excluded list](#publicly-excluded).
 
 | Name | Category | Stars | Tested takeaway | Preview | Added |
 | --- | --- | ---: | --- | --- | --- |
@@ -415,10 +415,10 @@ Logos, brand kits, posters, covers, illustrations, icons, social cards.
 
 ## 📦 Full Catalog
 
-The other **732** usable Skills. Each one works, but only for the right brief or with a caveat — the takeaway says which. Together with the 237 above, that is all **969** tested cards. Click a category to expand it.
+The other **733** usable Skills. Each one works, but only for the right brief or with a caveat — the takeaway says which. Together with the 237 above, that is all **970** tested cards. Click a category to expand it.
 
 <details>
-<summary><b>UI &amp; Web</b> · 178 more</summary>
+<summary><b>UI &amp; Web</b> · 179 more</summary>
 
 | Name | Stars | License | Tested takeaway | Preview |
 | --- | ---: | --- | --- | --- |
@@ -600,6 +600,7 @@ The other **732** usable Skills. Each one works, but only for the right brief or
 | [x-post-images-hd](https://github.com/doublesq97-ui/x-post-images-hd) | 9 | — | 11 long Refero design-system cheat-sheet images. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=x-post-images-hd) |
 | [Design Lineage (Yuanliu)](https://github.com/Jaqennn/design-lineage) | 2 | MIT | Once installed, Opus translates the movement you name into a restrained, object-grade product page: grayscale with a touch of… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=design-lineage) |
 | [Ruby Orbit (crimson crystal star orbit)](https://github.com/KomariF/ruby-orbit) | 1 | MIT | If you want exactly this mood of white-ground ice crystal, wine-red ruby and thin serif bilingual menus, it produces a finished… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=ruby-orbit-design) |
+| [Design Details Skill](https://github.com/designdetails-io/design-details-skill) | 0 | MIT | If you want a calm product homepage built on real photography with plenty of whitespace, install it: the result is clean, and… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=design-details-skill) |
 
 </details>
 
