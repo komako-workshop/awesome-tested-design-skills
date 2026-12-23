@@ -9,8 +9,8 @@
 先看真实成品和左右对比视频，再决定装不装。每天自动更新。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![1004+ 项实测 · 每日更新](https://img.shields.io/badge/1004%2B%20tested-updated%20daily-141413.svg)](https://stringers.io/skills/)
-[![960 组装与不装对比](https://img.shields.io/badge/960-with%20vs.%20without%20comparisons-2e9f6b.svg)](https://stringers.io/skills/)
+[![1029+ 项实测 · 每日更新](https://img.shields.io/badge/1029%2B%20tested-updated%20daily-141413.svg)](https://stringers.io/skills/)
+[![985 组装与不装对比](https://img.shields.io/badge/985-with%20vs.%20without%20comparisons-2e9f6b.svg)](https://stringers.io/skills/)
 [![34 项公开排雷](https://img.shields.io/badge/34-publicly%20excluded-c0392b.svg)](#publicly-excluded)
 [![CI](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2e9f6b.svg)](LICENSE)
@@ -25,9 +25,9 @@
 
 <p align="center"><sub>实测库里的真实截图。同一份需求、同一个模型，唯一的变量是装没装这个 Skill。</sub></p>
 
-**1004 个开源设计 Skill 同题实测**（装与不装各跑一遍）· **970 张可用卡片** · **237 项值得装** · **960 组装与不装对比** · **34 项公开排雷**
+**1029 个开源设计 Skill 同题实测**（装与不装各跑一遍）· **995 张可用卡片** · **238 项值得装** · **985 组装与不装对比** · **34 项公开排雷**
 
-榜单数据更新于 **2026-12-22**。每一行的「▶ 预览」都直接打开该 Skill 在 [stringers.io/skills](https://stringers.io/skills/) 上的左右对比，免费、不用登录。
+榜单数据更新于 **2026-12-23**。每一行的「▶ 预览」都直接打开该 Skill 在 [stringers.io/skills](https://stringers.io/skills/) 上的左右对比，免费、不用登录。
 
 ### 想直接问你的 Agent？
 
@@ -53,15 +53,15 @@ npx skills add komako-workshop/awesome-tested-design-skills
 ## 目录
 
 - [🔥 最近新测上榜](#latest-additions)
-- [⭐ 实测值得装](#worth-installing) —— 237 项，按品类分组
-  - [界面与网页](#worth-ui-web) (54)
+- [⭐ 实测值得装](#worth-installing) —— 238 项，按品类分组
+  - [界面与网页](#worth-ui-web) (55)
   - [滚动与动效](#worth-scroll-motion) (33)
   - [3D 与 WebGL](#worth-3d-webgl) (15)
   - [视频与 Remotion](#worth-video-remotion) (68)
   - [幻灯片与演示](#worth-slides-decks) (19)
   - [图表与信息图](#worth-diagrams-infographics) (19)
   - [品牌与海报](#worth-brand-posters) (29)
-- [📦 完整目录](#full-catalog) —— 其余 733 项备选可用
+- [📦 完整目录](#full-catalog) —— 其余 757 项备选可用
 - [🚫 公开排雷](#publicly-excluded) —— 34 项实测不推荐
 - [🤖 内置 Agent Skill](#built-in-agent-skill)
 - [🔬 实测方法与每日自动更新](#methodology)
@@ -70,22 +70,22 @@ npx skills add komako-workshop/awesome-tested-design-skills
 
 ## 🔥 最近新测上榜
 
-**2026-12-22 这一批新增了 25 个通过实测的 Skill**。下面是其中的亮点，其余 13 项见下方各榜单。同一批里还有 1 个项目进了[排雷名单](#publicly-excluded)。
+**2026-12-23 这一批新增了 25 个通过实测的 Skill**。下面是其中的亮点，其余 13 项见下方各榜单。
 
 | 名称 | 品类 | Star | 一句话实测结论 | 预览 | 入库 |
 | --- | --- | ---: | --- | --- | --- |
-| ⭐ [astra-animation](https://github.com/systoai-design/astra-animation) | 3D 与 WebGL | 246 | 做产品发布短片又想要角色和剧情，值得装：同一道题，装了的那支书会眨眼、邻居会挥手，故事一眼就懂。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=astra-animation) | 2026&#8209;12&#8209;22 |
-| ⭐ [Chiaki Video](https://github.com/qianqiucn/Chiakis-video-skill) | 视频与 Remotion | 72 | 做片头、落版和动态海报值得装：同一个模型装上后，大字、整屏换色和卡点明显更像专业片头。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=chiakis-video-skill) | 2026&#8209;12&#8209;22 |
-| [Awesome Nano Banana 3 Use Cases and Prompts Library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-use-cases-and-prompts-library) | 界面与网页 | 487 | 落地页和打光网页两道题，读库装 Skill 与同一个 Claude Opus 5.6 裸跑基本打平 | [▶&nbsp;预览](https://stringers.io/skills/#compare=awesome-nano-banana-3-use-cases-and-prompts-library) | 2026&#8209;12&#8209;22 |
-| [UiUi](https://github.com/ktiays/UiUi) | 界面与网页 | 159 | 想在网页或安卓上做出 iOS Liquid Glass 那种按住会鼓起、拖动会折射的手感，它明显胜过同模型裸写，换 WebKit 内核也不变样 | [▶&nbsp;预览](https://stringers.io/skills/#compare=uiui) | 2026&#8209;12&#8209;22 |
-| [nerv-ui](https://github.com/mdrbx/nerv-ui) | 界面与网页 | 110 | 要 EVA 式的作战指挥室大屏，点名用它，一次就能出黑底磷光、带全屏六角警报的成品，气质极地道 | [▶&nbsp;预览](https://stringers.io/skills/#compare=mdrbx-nerv-ui) | 2026&#8209;12&#8209;22 |
-| [ArchLayers](https://github.com/wei-yuming/archlayers-skill) | 图表与信息图 | 85 | 做方案 PPT 里的分层架构图又快又稳，还附带能继续改的 draw.io 文件 | [▶&nbsp;预览](https://stringers.io/skills/#compare=archlayers-skill) | 2026&#8209;12&#8209;22 |
-| [claude-caption-styles](https://github.com/Vibha-Ramprakash/claude-caption-styles) | 视频与 Remotion | 62 | 贴纸款字幕干净醒目，压在什么画面上都看得清，常发英文竖屏口播的个人账号值得装 | [▶&nbsp;预览](https://stringers.io/skills/#compare=claude-caption-styles) | 2026&#8209;12&#8209;22 |
-| [System Flow Diagrams](https://github.com/ClarkOhlenbusch/system-flow-diagrams) | 图表与信息图 | 62 | 装上后能稳定拿到清爽耐看、可拖动、一段段点亮的流程图，适合有人在旁边讲的技术分享 | [▶&nbsp;预览](https://stringers.io/skills/#compare=system-flow-diagrams) | 2026&#8209;12&#8209;22 |
-| [world360](https://github.com/rsael/world360) | 3D 与 WebGL | 62 | 要写实的 360° 环顾空间，它值得装：木纹、雾气、昼夜都像实景拍摄，10 分钟出片。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=world360) | 2026&#8209;12&#8209;22 |
-| [kinetic-typography-skills](https://github.com/iart-ai/kinetic-typography-skills) | 滚动与动效 | 61 | 网页大标题装了明显更好，粗细变化贴着文案走，停下来也耐看 | [▶&nbsp;预览](https://stringers.io/skills/#compare=kinetic-typography-skills) | 2026&#8209;12&#8209;22 |
-| [VS Code Lyric Studio](https://github.com/adityaputrabramasta/vscode-lyric-studio) | 视频与 Remotion | 61 | 只在想要「深夜屏幕特写」这一种代码歌词竖屏视频时才值得装：发光光标、鲜艳代码和大胆运镜很有质感。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=vscode-lyric-studio) | 2026&#8209;12&#8209;22 |
-| [character-factory-skills](https://github.com/luccacerfz/character-factory-skills) | 3D 与 WebGL | 59 | 做俯视角手游小角色可以装：锤子和脸始终不被挡住，缩到很小也认得出来。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=character-factory-skills) | 2026&#8209;12&#8209;22 |
+| ⭐ [Batu's Skills](https://github.com/batuhankarasakal/Skills) | 界面与网页 | 127 | 它不会让页面第一眼更漂亮，但会让排序、切图表、删除撤销这些动作明显更顺，做后台、看板这类天天要点的界面值得装 | [▶&nbsp;预览](https://stringers.io/skills/#compare=batuhankarasakal-skills) | 2026&#8209;12&#8209;23 |
+| [draw-your-font](https://github.com/danilo-znamerovszkij/draw-your-font) | 品牌与海报 | 910 | 拍一页手写字就能得到像本人的可用字体，做海报标题和小店物料很出彩。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=draw-your-font) | 2026&#8209;12&#8209;23 |
+| [gtrk CLI](https://github.com/Gitruck/cli) | 视频与 Remotion | 862 | 只想要一支好看的短片，不用装：同一个模型不装它，画面一样能打，有几处还更抓眼。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=gitruck-cli) | 2026&#8209;12&#8209;23 |
+| [animation-styles](https://github.com/deenukhan/animation-styles) | 滚动与动效 | 480 | 39 种画风先看样片再点名，选风格、给同一个故事换皮肤都很省事，约 6 分半一支、换风格约 3 分钟。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=animation-styles) | 2026&#8209;12&#8209;23 |
+| [character-rig-craft](https://github.com/YILING0013/character-rig-craft) | 3D 与 WebGL | 124 | 装上它，约 9 分钟能把一个没绑骨骼的角色做成会蹲、会伸懒腰、会走路的动画，举手时肩膀明显更像样。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=character-rig-craft) | 2026&#8209;12&#8209;23 |
+| [Product Design Rules](https://github.com/smmd999/product-design-rules) | 界面与网页 | 105 | 想把能用但不好看的产品界面换成干净、克制、像成熟商业软件的样子，可以装。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=product-design-rules) | 2026&#8209;12&#8209;23 |
+| [video-skills](https://github.com/MiniH3/video-skills) | 视频与 Remotion | 100 | 装上它，商品片和短剧都能拍得像样，但同一个模型不装也是这个水准，短剧还更完整一点。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=minih3-video-skills) | 2026&#8209;12&#8209;23 |
+| [Open Mograph](https://github.com/Chrixtia/open-mograph) | 滚动与动效 | 79 | 只想要一支好看的动效短片，不用装：两道同题对照里，同一个模型不装它也做得一样好，插画那题我们还更喜欢没装的。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=open-mograph) | 2026&#8209;12&#8209;23 |
+| [tressform](https://github.com/Lynays/tressform) | 3D 与 WebGL | 64 | 装上它能在 6 分钟左右做出一顶各个角度都成立、能继续改的动漫头发 | [▶&nbsp;预览](https://stringers.io/skills/#compare=tressform) | 2026&#8209;12&#8209;23 |
+| [denkocut](https://github.com/Denkocut/denkocut) | 视频与 Remotion | 57 | 经常剪真人口播、课程、采访就值得装：剪得稳、字幕干净，每一处都能单独改、单独撤销。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=denkocut) | 2026&#8209;12&#8209;23 |
+| [zhouxing-ppt-skill](https://github.com/ZhouXing-AI/zhouxing-ppt-skill) | 幻灯片与演示 | 57 | 成片干净耐看、字清楚，还能在浏览器里改字、换图 | [▶&nbsp;预览](https://stringers.io/skills/#compare=zhouxing-ppt-skill) | 2026&#8209;12&#8209;23 |
+| [CVPR-Figure](https://github.com/ChizkiyahuOhayon/CVPR-Figure) | 幻灯片与演示 | 56 | 写论文、开题要画方法图可以装，成图克制统一，像顶会正文插图，还能在 PowerPoint 里改。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=cvpr-figure) | 2026&#8209;12&#8209;23 |
 
 <sub>⭐ = 进入「值得装」榜单；其余为看场景备选：能用，但要对上合适的需求。</sub>
 
@@ -93,13 +93,13 @@ npx skills add komako-workshop/awesome-tested-design-skills
 
 ## ⭐ 实测值得装
 
-同一份需求装与不装各跑一遍后，表现最站得住的 **237** 个 Skill。按你要做的东西分组，组内按 GitHub Star 排序。Star 数不等于结论 —— 先看一句话结论，再点「▶ 预览」。
+同一份需求装与不装各跑一遍后，表现最站得住的 **238** 个 Skill。按你要做的东西分组，组内按 GitHub Star 排序。Star 数不等于结论 —— 先看一句话结论，再点「▶ 预览」。
 
 [界面与网页](#worth-ui-web) · [滚动与动效](#worth-scroll-motion) · [3D 与 WebGL](#worth-3d-webgl) · [视频与 Remotion](#worth-video-remotion) · [幻灯片与演示](#worth-slides-decks) · [图表与信息图](#worth-diagrams-infographics) · [品牌与海报](#worth-brand-posters)
 
 <a id="worth-ui-web"></a>
 
-### 界面与网页 (54)
+### 界面与网页 (55)
 
 落地页、后台与仪表盘、手机 App 界面、组件库、设计系统。
 
@@ -150,6 +150,7 @@ npx skills add komako-workshop/awesome-tested-design-skills
 | [oh-my-design](https://github.com/3x-haust/oh-my-design) | 218 | MIT | 做营销页/产品官网时能让 AI 交出编辑感、非模板的作品，排版和中文文案明显胜过不装的同模型 | [▶&nbsp;预览](https://stringers.io/skills/#compare=3x-haust-oh-my-design) |
 | [architecture-diagram-skill](https://github.com/konraddzbik/architecture-diagram-skill) | 199 | MIT | 需要给团队讲清楚系统里请求怎么流转的就装：同一句话，装了它出来的是暗色/亮色都完整、能直接拿去演示的交互图 | [▶&nbsp;预览](https://stringers.io/skills/#compare=architecture-diagram-skill) |
 | [avoid-ai-design](https://github.com/funboy322/avoid-ai-design) | 190 | MIT | 专治 AI 前端撞脸的审查改写 skill：同模型同题下，对照组两题都掉进奶油+赤陶，装上后各自换成贴合题材的克制设计且交互不坏 | [▶&nbsp;预览](https://stringers.io/skills/#compare=avoid-ai-design) |
+| [Batu's Skills](https://github.com/batuhankarasakal/Skills) | 127 | MIT | 它不会让页面第一眼更漂亮，但会让排序、切图表、删除撤销这些动作明显更顺，做后台、看板这类天天要点的界面值得装 | [▶&nbsp;预览](https://stringers.io/skills/#compare=batuhankarasakal-skills) |
 | [萌 UI Skill (moe-ui-skill)](https://github.com/s1dashu/moe-ui-skill) | 102 | MIT | 做治愈可爱、插画驱动的 App 且 Agent 能生图时值得装：从角色到底栏图标都统一成一套手绘语言，这是同模型裸做做不到的 | [▶&nbsp;预览](https://stringers.io/skills/#compare=moe-ui-skill) |
 | [Unparalleled](https://github.com/Phantom-Con-Artist/unparalleled-skillset) | 92 | MIT | 同题同模型对照里，不装时 Claude 交出的是「奶油底+衬线标题+手机样机」的标准 App 落地页，装上后首屏变成一整张实时声谱图、夜蓝配信号黄… | [▶&nbsp;预览](https://stringers.io/skills/#compare=unparalleled-skillset) |
 | [Visant Skills](https://github.com/pedrojaques99/visant-skills-public) | 92 | MIT | 同题对照里，装上后页面删掉了小标签、斜体彩色标题词、假 Logo 墙和编造好评，换成产品自己的界面画面，更短、更可信、像真产品 | [▶&nbsp;预览](https://stringers.io/skills/#compare=visant-skills-public) |
@@ -415,10 +416,10 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 
 ## 📦 完整目录
 
-其余 **733** 项备选可用：都能用，但要对上场景或带着附加条件，一句话结论里写明了。加上上面的 237 项，就是全部 **970** 张实测卡片。点开品类即可展开。
+其余 **757** 项备选可用：都能用，但要对上场景或带着附加条件，一句话结论里写明了。加上上面的 238 项，就是全部 **995** 张实测卡片。点开品类即可展开。
 
 <details>
-<summary><b>界面与网页</b> · 另有 179 项</summary>
+<summary><b>界面与网页</b> · 另有 184 项</summary>
 
 | 名称 | Star | 协议 | 一句话实测结论 | 预览 |
 | --- | ---: | --- | --- | --- |
@@ -561,6 +562,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 | [design-skills](https://github.com/ihlamury/design-skills) | 112 | — | 装上不会更惊艳：Linear、Stripe 这类大牌模型凭记忆做得更像也更有光泽，装后反而更克制朴素 | [▶&nbsp;预览](https://stringers.io/skills/#compare=ihlamury-design-skills) |
 | [nerv-ui](https://github.com/mdrbx/nerv-ui) | 110 | MIT | 要 EVA 式的作战指挥室大屏，点名用它，一次就能出黑底磷光、带全屏六角警报的成品，气质极地道 | [▶&nbsp;预览](https://stringers.io/skills/#compare=mdrbx-nerv-ui) |
 | [fireworks-design](https://github.com/yizhiyanhua-ai/fireworks-design) | 108 | MIT | 同模型同题对照，成品明显更精致：全页围绕一个视觉创意，还有可交互的演示区。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=fireworks-design) |
+| [Product Design Rules](https://github.com/smmd999/product-design-rules) | 105 | — | 想把能用但不好看的产品界面换成干净、克制、像成熟商业软件的样子，可以装。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=product-design-rules) |
 | [last-mile](https://github.com/AnimaEcho/last-mile) | 99 | CC-BY-4.0 | 它是上线前的收尾质检手，不是动效生成器：装上后同一模型交出的界面动效更克制、更统一，进场约 150–220ms… | [▶&nbsp;预览](https://stringers.io/skills/#compare=last-mile) |
 | [super-prototyping](https://github.com/ReScienceLab/super-prototyping) | 98 | Apache-2.0 | 照截图复刻 iOS 界面很强，3 分半复刻的一屏和原图放在一起几乎看不出差别 | [▶&nbsp;预览](https://stringers.io/skills/#compare=super-prototyping) |
 | [Gesso anti-slop](https://github.com/Gesso-Build/skills) | 96 | MIT | 它是出片前的审片工具，不是风格：能稳定拿掉漂浮徽章、斜体转折标题、蓬松阴影等 AI 痕迹，让落地页更像真实产品… | [▶&nbsp;预览](https://stringers.io/skills/#compare=gesso-build-skills) |
@@ -584,9 +586,13 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 | [Stark](https://github.com/f0d010c/stark) | 56 | Apache-2.0 | 做原生 App 原型时能把画面从紫色渐变 SaaS 卡片拉回更像 iOS 26 / Material 3 Ex… | [▶&nbsp;预览](https://stringers.io/skills/#compare=stark) |
 | [AItoFigma (ai-to-figma)](https://github.com/Niall-Young/AItoFigma) | 53 | MIT | 图生 UI 效果图质量很高、三分钟内落成结构规整的页面，最终要交 Figma 可编辑稿的人值得装 | [▶&nbsp;预览](https://stringers.io/skills/#compare=aitofigma) |
 | [AntiSlopUI](https://github.com/Vanszs/AntiSlopUI) | 53 | MIT | 能把 AI 出的界面从流行模板脸拉回克制、诚实、可上线的正经产品，且不编造数据 | [▶&nbsp;预览](https://stringers.io/skills/#compare=antislopui) |
+| [cara-propria](https://github.com/matheusmongarde/cara-propria) | 53 | MIT | 做多页 App、小店后台可以装，每页会多出一个贴合行业的画面，整体也更统一。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=cara-propria) |
+| [editorial-taste](https://github.com/iamshakibali/editorial-taste) | 52 | MIT | 想要稳妥、耐看的黑白灰杂志感页面就装，产品工具页尤其出彩 | [▶&nbsp;预览](https://stringers.io/skills/#compare=editorial-taste) |
 | [memi](https://github.com/memi-design/memi) | 51 | MIT | memi 是界面审计/CI 闸门而非审美 Skill：同一模型装与不装改出的页面几乎一样、分数同为 99，装后… | [▶&nbsp;预览](https://stringers.io/skills/#compare=memi) |
 | [startercn](https://github.com/shadcn-labs/startercn) | 51 | MIT | 它不会让界面更好看，而是让你更快拥有一个 ui.shadcn.com 同款的组件文档站 | [▶&nbsp;预览](https://stringers.io/skills/#compare=startercn) |
+| [Tui-Design-Skill](https://github.com/sairaj027/Tui-Design-Skill) | 50 | MIT | 装上它，AI 做的终端应用留白舒服、几乎不画框，还会多一个让人记住的图形 | [▶&nbsp;预览](https://stringers.io/skills/#compare=sairaj027-tui-design-skill) |
 | [tui-design-skill](https://github.com/gfargo/tui-design-skill) | 50 | MIT | 它不会让终端截图更炫，反而让 TUI/CLI 更克制、更像 k9s/lazygit 式的专业工具，小窗口、快捷… | [▶&nbsp;预览](https://stringers.io/skills/#compare=tui-design-skill) |
+| [variant-design-skill](https://github.com/YuqingNicole/variant-design-skill) | 50 | MIT | 页面该长什么样还没定，可以装：它一次给三版，连信息怎么摆、怎么用都不同，选定后也好改。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=variant-design-skill) |
 | [kheSkills (HKTITAN/skills)](https://github.com/HKTITAN/skills) | 49 | MIT | 做产品界面时它能把 AI 页面从模板味拉回克制、有完成度的样子，值得装 | [▶&nbsp;预览](https://stringers.io/skills/#compare=hktitan-skills) |
 | [smartisan-ui-skill](https://github.com/lemonteaau/smartisan-ui-skill) | 49 | 自定义 | 做锤子手机风格的 App 原型/设置页时最地道，对话框、Toast、右滑删除都还原真机 | [▶&nbsp;预览](https://stringers.io/skills/#compare=smartisan-ui-skill) |
 | [use-ui-libraries](https://github.com/cruzedevelopment/use-ui-libraries) | 47 | MIT | 它让 Claude 改用 shadcn/ui 和现成 AI 对话组件来拼界面，代码更规范、更好维护，但成品的视… | [▶&nbsp;预览](https://stringers.io/skills/#compare=use-ui-libraries) |
@@ -605,7 +611,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 </details>
 
 <details>
-<summary><b>滚动与动效</b> · 另有 93 项</summary>
+<summary><b>滚动与动效</b> · 另有 97 项</summary>
 
 | 名称 | Star | 协议 | 一句话实测结论 | 预览 |
 | --- | ---: | --- | --- | --- |
@@ -645,6 +651,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 | [video2ascii](https://github.com/elijah0528/video2ascii) | 526 | — | React 里一行组件就能把视频变成带鼠标光痕的彩色 ASCII 字符画，暗底单主体素材出片稳 | [▶&nbsp;预览](https://stringers.io/skills/#compare=video2ascii) |
 | [live2d-forge](https://github.com/pengx17/live2d-forge) | 520 | MIT | 成片质感是同类里少见的真体积感——三维转头、分层眼球、贴着材质走的窗光，明显高于同一模型不装时做的“平面推图”版 | [▶&nbsp;预览](https://stringers.io/skills/#compare=live2d-forge) |
 | [Lucian UX/UI Prompt (lucian-uxui skill)](https://github.com/Seokwoooo/lucian-uxui-prompt) | 509 | MIT | 静态审美和裸跑 Claude 几乎同一路，没 AI 味主要靠模型本身 | [▶&nbsp;预览](https://stringers.io/skills/#compare=lucian-uxui-prompt) |
+| [animation-styles](https://github.com/deenukhan/animation-styles) | 480 | MIT | 39 种画风先看样片再点名，选风格、给同一个故事换皮肤都很省事，约 6 分半一支、换风格约 3 分钟。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=animation-styles) |
 | [Blueprint Before/After (blueprint-animation)](https://github.com/moguzbulbul/blueprint-animation) | 451 | 自定义 | 专做 UX 改版讲解动画：白底青线的蓝图扫描风格辨识度极高，同题明显胜过裸跑模型，作品集/面试讲改版很出片 | [▶&nbsp;预览](https://stringers.io/skills/#compare=blueprint-animation) |
 | [Number Flow React Native](https://github.com/Rednegniw/number-flow-react-native) | 430 | MIT | 做 React Native App 且界面上有实时变化的数字（金融/健身/计时）就装，一行代码换来接近 Ap… | [▶&nbsp;预览](https://stringers.io/skills/#compare=number-flow-react-native) |
 | [PixiJS Skills](https://github.com/pixijs/pixijs-skills) | 402 | MIT | PixiJS 官方的 AI 用法手册，不改变画面审美 | [▶&nbsp;预览](https://stringers.io/skills/#compare=pixijs-skills) |
@@ -684,11 +691,14 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 | [Motion Library](https://github.com/ronkenx9/motion-library-skill) | 83 | MIT | 做产品发布短片时，装了它能让同一个模型的片子更像品牌片：换场更有明暗节奏，只用一种强调色，用一条视觉线索贯穿全… | [▶&nbsp;预览](https://stringers.io/skills/#compare=motion-library-skill) |
 | [Hielo](https://github.com/laurasandoval/Hielo) | 82 | MIT | iOS 26 聊天/笔记/AI 输入框想要“菜单浮在键盘上”的原生液态玻璃效果时，它一次编译就出片，而不装的对… | [▶&nbsp;预览](https://stringers.io/skills/#compare=hielo) |
 | [Avara UI](https://github.com/AlgorizeTech/Avara-UI) | 80 | MIT | 单个动效组件成色远高于星数（信封评价、翻牌、3D 扇形轮播可直接上线），但同题对照中整页审美并未明显超过裸模型 | [▶&nbsp;预览](https://stringers.io/skills/#compare=avara-ui) |
+| [Open Mograph](https://github.com/Chrixtia/open-mograph) | 79 | MIT | 只想要一支好看的动效短片，不用装：两道同题对照里，同一个模型不装它也做得一样好，插画那题我们还更喜欢没装的。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=open-mograph) |
 | [diorama](https://github.com/educlopez/diorama) | 75 | MIT | 装上后 Claude 做的等距动效小场景明显更克制、更一致、更像设计师出品，还白送线稿/单色/夜景多套主题 | [▶&nbsp;预览](https://stringers.io/skills/#compare=diorama) |
 | [shadcn-m3e](https://github.com/Crysta1221/shadcn-m3e) | 69 | MIT | 想要 Android 16 / Pixel 式圆润、会变形的 Material 3 Expressive 气质… | [▶&nbsp;预览](https://stringers.io/skills/#compare=shadcn-m3e) |
 | [rn-expandable-tab-liquid-glass](https://github.com/iamitkhatkar/rn-expandable-tab-liquid-glass) | 68 | — | 单组件 iOS 26 液态玻璃可展开底栏示范工程，不是通用设计 Skill | [▶&nbsp;预览](https://stringers.io/skills/#compare=rn-expandable-tab-liquid-glass) |
 | [kinetic-typography-skills](https://github.com/iart-ai/kinetic-typography-skills) | 61 | MIT | 网页大标题装了明显更好，粗细变化贴着文案走，停下来也耐看 | [▶&nbsp;预览](https://stringers.io/skills/#compare=kinetic-typography-skills) |
 | [青音液态玻璃 qyin-liquid-glass](https://github.com/Qyin24/qyin-liquid-glass) | 57 | GPL-3.0 | 有照片背景的手机界面可以装：玻璃通透、按压和滑动顺手，文字不碎，出片比不装快近一半，改起来也省事。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=qyin-liquid-glass) |
+| [flow-live-wallpaper-skill](https://github.com/10291124jcjc-dotcom/flow-live-wallpaper-skill) | 54 | — | 自带题材直接用就很好看，适合想把闲置 Google Flow 积分变成插画动态壁纸的人 | [▶&nbsp;预览](https://stringers.io/skills/#compare=flow-live-wallpaper-skill) |
+| [image-to-live2d](https://github.com/mvrks-inc/image-to-live2d) | 53 | Apache-2.0 | 想要一个能长期出镜、会真转头、能换手势的二次元角色，它值得装，成品是可以反复使用的 Live2D 模型。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=image-to-live2d) |
 | [ui-sound-design-skill](https://github.com/dannyjpwilliams/ui-sound-design-skill) | 49 | MIT | 目前少见的专做 UI 音效的 Skill：同模型对照下，它让整套合成音更暖、更闷、更克制，口语微调 30 秒一… | [▶&nbsp;预览](https://stringers.io/skills/#compare=ui-sound-design-skill) |
 | [motiq](https://github.com/RMahammad/motiq) | 48 | MIT | 做 AI Agent 控制台、部署后台、运维看板时，motiq 能一条命令装下状态齐全、动效克制、可编辑的组件 | [▶&nbsp;预览](https://stringers.io/skills/#compare=motiq) |
 | [Vibe Puppet 一张图一个 IP](https://github.com/flowith-ai/vibe-puppet) | 35 | MIT | 成片是开源里少见的可直接发的二次元直播/角色宣传级别，静止帧与原画逐像素一致、转头有立体感 | [▶&nbsp;预览](https://stringers.io/skills/#s=vibe-puppet) |
@@ -706,7 +716,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 </details>
 
 <details>
-<summary><b>3D 与 WebGL</b> · 另有 100 项</summary>
+<summary><b>3D 与 WebGL</b> · 另有 104 项</summary>
 
 | 名称 | Star | 协议 | 一句话实测结论 | 预览 |
 | --- | ---: | --- | --- | --- |
@@ -782,6 +792,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 | [mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills) | 128 | MIT | 只装 Skill、不接付费的 Mint 素材时，成品是干净克制的 3D 产品页和完整可玩的小游戏，但画面与不装… | [▶&nbsp;预览](https://stringers.io/skills/#compare=mint-threejs-skills) |
 | [VibeFilming](https://github.com/chanlyccc/VibeFilming) | 126 | MIT | 完整版是要接火山方舟的 AI MV 导演系统 | [▶&nbsp;预览](https://stringers.io/skills/#compare=vibefilming) |
 | [animaJS](https://github.com/maxliebscher/animaJS) | 124 | MIT | 页面里只要出现会动的动物，它就是碾压级增益：同一模型裸写只拼出关节像木偶的胶囊马，接入后一次成功，交出肌肉、鬃… | [▶&nbsp;预览](https://stringers.io/skills/#compare=animajs) |
+| [character-rig-craft](https://github.com/YILING0013/character-rig-craft) | 124 | MIT | 装上它，约 9 分钟能把一个没绑骨骼的角色做成会蹲、会伸懒腰、会走路的动画，举手时肩膀明显更像样。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=character-rig-craft) |
 | [flornkm/skills（webgl-components）](https://github.com/flornkm/skills) | 117 | MIT | 做 WebGL 玻璃球、流光头像这类装饰时，装上后玻璃有折射色散质感，48 个头像能一眼区分，没显卡时也不会全… | [▶&nbsp;预览](https://stringers.io/skills/#compare=flornkm-skills) |
 | [animation-engine](https://github.com/nocodehack/animation-engine) | 114 | Apache-2.0 | 想要 3D 动画解说 Short 的质感，它是最快的路：一条指令约 7 分钟就出一支有光影和运镜的成片，同一个… | [▶&nbsp;预览](https://stringers.io/skills/#compare=animation-engine) |
 | [voxel-icon](https://github.com/BIAsia/voxel-icon) | 108 | 自定义 | 做一整套风格统一的 3D 体素图标或 emoji 时值得装，装后同一模型从暗场辉光加上千个小方块的技术演示风… | [▶&nbsp;预览](https://stringers.io/skills/#compare=voxel-icon) |
@@ -798,6 +809,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 | [Vibe3D](https://github.com/kevinpbuckley/Vibe3D) | 69 | MIT | 它只服务 UE 5.8 编辑器里的程序化建模，做游戏资产的人值得一试。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=vibe3d) |
 | [Endless Scene 无限旅程 3D 场景](https://github.com/josazar/skill-endless-scene) | 64 | MIT | 读了它之后同一模型做的无限旅程镜头远中近分层、路边节奏和冲刺推镜明显更像电影追车，雨夜公路差距最大 | [▶&nbsp;预览](https://stringers.io/skills/#compare=endless-scene) |
 | [threecn](https://github.com/ln-dev7/threecn) | 64 | MIT | 一盒克制干净、偏科技紫的 shadcn 3D 背景件，装得快、不易出丑 | [▶&nbsp;预览](https://stringers.io/skills/#compare=threecn) |
+| [tressform](https://github.com/Lynays/tressform) | 64 | 自定义 | 装上它能在 6 分钟左右做出一顶各个角度都成立、能继续改的动漫头发 | [▶&nbsp;预览](https://stringers.io/skills/#compare=tressform) |
 | [UE-VFX-Skill](https://github.com/DaxingVFX/UE-VFX-Skill) | 63 | MIT | 做网页/UI 的不用装，它服务的是 UE Niagara 游戏技能特效 | [▶&nbsp;预览](https://stringers.io/skills/#compare=ue-vfx-skill) |
 | [Winter Deck](https://github.com/qwbwj3/winter-deck-skill) | 63 | MIT | 装上后出片快（同题 1 分 40 秒）、构图稳、可在浏览器里直接改，像一份克制的经营杂志 | [▶&nbsp;预览](https://stringers.io/skills/#compare=winter-deck-skill) |
 | [world360](https://github.com/rsael/world360) | 62 | MIT | 要写实的 360° 环顾空间，它值得装：木纹、雾气、昼夜都像实景拍摄，10 分钟出片。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=world360) |
@@ -805,6 +817,8 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 | [character-factory-skills](https://github.com/luccacerfz/character-factory-skills) | 59 | MIT | 做俯视角手游小角色可以装：锤子和脸始终不被挡住，缩到很小也认得出来。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=character-factory-skills) |
 | [estilo-zelva](https://github.com/99phx/estilo-zelva) | 59 | 自定义 | 点名用它自带的角色和场景来拍，成片有绘本动画的完成度，值得装 | [▶&nbsp;预览](https://stringers.io/skills/#compare=estilo-zelva) |
 | [ai-film-set-reconstruction](https://github.com/Henglu1129/ai-film-set-reconstruction) | 56 | — | 同题两轮对照，装了它画面没有变好看，同一个模型裸跑的 3D 片场和拉片视频反而更耐看。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=ai-film-set-reconstruction) |
+| [栗子老师的材质 Skill（lizi-pbr-skill）](https://github.com/Dalizi2026/lizi-pbr-skill) | 56 | 自定义 | 有 Blender 和现成白模、要给相机皮具这类皮革金属产品出写实棚拍图，可以装，近看皮革和镜片明显更真 | [▶&nbsp;预览](https://stringers.io/skills/#compare=lizi-pbr-skill) |
+| [holo-card-3d](https://github.com/deepslit/holo-card-3d) | 50 | MIT | 有一批立绘、宠物照想快速做成能拖、能翻面、能拆包的闪卡，它值得装，主题和六种闪法都是现成的。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=holo-card-3d) |
 | [Atelier UI](https://github.com/whatisjery/atelier-ui) | 48 | MIT | 做摄影/工作室/品牌这类沉浸式作品集时，它能补上手写做不到的流体光标、照片球等 WebGL 惊艳瞬间。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=atelier-ui) |
 | [taohuayuan（桃源 · 豁然开朗）](https://github.com/JimLiu/taohuayuan) | 33 | — | 做古文/诗词类沉浸式 3D 叙事网页时，它的提示词能稳定带出宣纸楷体、竖排字幕、镜头贴原文的东方书卷气，明显好… | [▶&nbsp;预览](https://stringers.io/skills/#compare=taohuayuan) |
 | [BeatAPI Astra 128 条实证 Prompt 与工程蓝图](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts) | 11 | 自定义 | 读库后成片更有“电影感”（遮幅、片名、逆光、分镜节奏），撞到同题案例时还能直接拿到玩法骨架 | [▶&nbsp;预览](https://stringers.io/skills/#compare=beatapi-astra-128-prompts) |
@@ -814,7 +828,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 </details>
 
 <details>
-<summary><b>视频与 Remotion</b> · 另有 174 项</summary>
+<summary><b>视频与 Remotion</b> · 另有 180 项</summary>
 
 | 名称 | Star | 协议 | 一句话实测结论 | 预览 |
 | --- | ---: | --- | --- | --- |
@@ -872,6 +886,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 | [归藏 product video skill](https://github.com/op7418/guizang-product-video-skill) | 1.0k | AGPL-3.0 | 给 Web/React 产品做版本更新短片时值得装：画面里是真组件、真动效，有明暗节奏和完整配乐音效，工程好改 | [▶&nbsp;预览](https://stringers.io/skills/#compare=guizang-product-video-skill) |
 | [director](https://github.com/s1dashu/director) | 901 | MIT | 不会让单帧更惊艳，强在主角与音色全片稳定、镜头有具体表演 | [▶&nbsp;预览](https://stringers.io/skills/#compare=director) |
 | [visual-skills](https://github.com/smixs/visual-skills) | 895 | CC-BY-4.0 | 用 Seedance/Kling/Veo 做 AI 短片的人值得装：成片从一串好看空镜变成有起承转合、克制写实… | [▶&nbsp;预览](https://stringers.io/skills/#compare=visual-skills) |
+| [gtrk CLI](https://github.com/Gitruck/cli) | 862 | MIT | 只想要一支好看的短片，不用装：同一个模型不装它，画面一样能打，有几处还更抓眼。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=gitruck-cli) |
 | [FableCut](https://github.com/ronak-create/FableCut) | 850 | MIT | 做社媒竖屏短片、想让 AI 剪完人还能接着改时间线，它是最像样的选择 | [▶&nbsp;预览](https://stringers.io/skills/#compare=fablecut) |
 | [make-the-film](https://github.com/JamesDimachkie/make-the-film) | 796 | Apache-2.0 | 能让 AI 一句话交出有剧情、有配乐、可直接播放的短片，叙事和交付比同模型裸跑更稳 | [▶&nbsp;预览](https://stringers.io/skills/#compare=make-the-film) |
 | [snapcn](https://github.com/shadcn-labs/snapcn) | 794 | MIT | 装上后 AI 做的 Remotion 发布片从“会动的 PPT”升级为有电影感的文字运镜，字稳节奏好 | [▶&nbsp;预览](https://stringers.io/skills/#compare=snapcn) |
@@ -943,6 +958,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 | [Drawn by Code](https://github.com/illodev/drawn-by-code) | 105 | 自定义 | 做风格化短片（片头、品牌小动画、插画讲解段落）值得装：一句话几分钟出一支水墨像水墨、蓝图像蓝图的真材质成片，且… | [▶&nbsp;预览](https://stringers.io/skills/#compare=drawn-by-code) |
 | [Shotkit](https://github.com/whystrohm/shotkit) | 104 | Apache-2.0 | 单帧好看程度取决于你用的生图/视频模型，装不装差别不大 | [▶&nbsp;预览](https://stringers.io/skills/#compare=shotkit) |
 | [blender-mcp](https://github.com/bpy-dev/blender-mcp) | 102 | GPL-3.0 | 画面好看程度和直接让 Claude 写 Blender 脚本差不多 | [▶&nbsp;预览](https://stringers.io/skills/#compare=blender-mcp) |
+| [video-skills](https://github.com/MiniH3/video-skills) | 100 | MIT | 装上它，商品片和短剧都能拍得像样，但同一个模型不装也是这个水准，短剧还更完整一点。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=minih3-video-skills) |
 | [大头拼贴 bighead-collage](https://github.com/HeyChengC/bighead-collage) | 99 | 自定义 | 做人物/商业故事竖屏号就直接装：大头剪纸站在实物小舞台上演文案，辨识度明显高于同模型裸跑的老照片模板片 | [▶&nbsp;预览](https://stringers.io/skills/#compare=bighead-collage) |
 | [Community video editing skills (Subclip)](https://github.com/subclip-app/community-video-editing-skills) | 97 | MIT | 同模型同题 A/B：读了库里 product-launch-motion 等 3 条技能后，15 秒发布片从「… | [▶&nbsp;预览](https://stringers.io/skills/#compare=community-video-editing-skills) |
 | [Mini Game Video Skill](https://github.com/springwall/mini-game-video-skill) | 96 | MIT | 给浏览器能打开的小游戏无人值守做 30–70 秒实机宣传片，画面和分数 100% 真实、16:9/9:16 一… | [▶&nbsp;预览](https://stringers.io/skills/#s=mini-game-video-skill) |
@@ -971,10 +987,14 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 | [gbro-collage-info](https://github.com/pyang5166/gbro-collage-info) | 58 | MIT | 想要整期口播信息图统一、克制、有杂志感且给字幕留位就装它，出片稳、不编数据 | [▶&nbsp;预览](https://stringers.io/skills/#compare=gbro-collage-info) |
 | [tiktok-video-skills](https://github.com/iart-ai/tiktok-video-skills) | 58 | MIT | 经常做口播、科普类竖屏短片可以装：标题第一帧就完整亮出来，结尾更有力，还能接回开头。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=tiktok-video-skills) |
 | [bang-film](https://github.com/bangtutorial/bang-film) | 57 | MIT | 做水果短剧就装：同一句需求、同一个视频模型，装了是整颗水果长出五官的动画电影质感，没装多半是人脸嵌在果壳里。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=bang-film) |
+| [denkocut](https://github.com/Denkocut/denkocut) | 57 | AGPL-3.0 | 经常剪真人口播、课程、采访就值得装：剪得稳、字幕干净，每一处都能单独改、单独撤销。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=denkocut) |
 | [story-handdrawn-video](https://github.com/liangdabiao/story-handdrawn-video) | 57 | — | 故事文本一条命令变成带旁白、毛笔字幕的 9:16 蜡笔绘本短视频，画风克制、辨识度高 | [▶&nbsp;预览](https://stringers.io/skills/#compare=story-handdrawn-video) |
 | [CutCraft](https://github.com/chang416/cutcraft) | 56 | MIT | 剪口播稳当干净，还会一起交付字幕文件、逐字稿和归好档的工程 | [▶&nbsp;预览](https://stringers.io/skills/#compare=cutcraft) |
 | [Pixel RPG MV Skill](https://github.com/10291124jcjc-dotcom/pixel-rpg-mv-skill) | 56 | MIT | 想要大头小人加血条、存档菜单的怀旧歌词 MV，或打工人吐槽短段子，可以装，约 5 分钟出一支完整成片 | [▶&nbsp;预览](https://stringers.io/skills/#compare=pixel-rpg-mv-skill) |
 | [Unparalleled Motion Design](https://github.com/Phantom-Con-Artist/unparalleled-motion-design) | 56 | MIT | 能把 Agent 从“暗底光晕幻灯片”里拽出来：品牌色明暗交替、换场有承接，但第一遍 /create 仍是硬切… | [▶&nbsp;预览](https://stringers.io/skills/#compare=unparalleled-motion-design) |
+| [Dokumenter Vertikal 3D](https://github.com/yudhaharsanto/dokumenter-vertikal-3d) | 53 | — | 能稳定做出有电影感的竖屏 3D 纪录短片，字幕醒目、自带 MP4 导出 | [▶&nbsp;预览](https://stringers.io/skills/#compare=dokumenter-vertikal-3d) |
+| [Product Film 1.0](https://github.com/Jinchun-Liu/product-film) | 52 | — | 装上它，成片更有悬念、机位变化更多，暗场金属的气质更像商业发布片 | [▶&nbsp;预览](https://stringers.io/skills/#compare=product-film) |
+| [ricksclips-style-shorts](https://github.com/WinkLore/ricksclips-style-shorts) | 52 | MIT | 想做 Ricks Clips 那种圆头纸片小人的系列故事短片，值得装：画风更对味，背景路人也跟着剧情变脸。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=ricksclips-style-shorts) |
 | [Roblox-Blender-Animation-Skill](https://github.com/Hyant4/Roblox-Blender-Animation-Skill) | 39 | — | 它是 Roblox 风竖屏短片的前期策划包：同题对照，故事有伏笔、有主动选择、有尾声钩子，镜头更懂静音第一秒 | [▶&nbsp;预览](https://stringers.io/skills/#compare=roblox-blender-animation-skill) |
 | [remotion-guofeng-starter](https://github.com/AllenAI2014/remotion-guofeng-starter) | 37 | 自定义 | 能稳定复现辨识度很高的“白描纸片 + 朱红印章 + 撕纸转场”国风短片，适合做成语、古诗系列 | [▶&nbsp;预览](https://stringers.io/skills/#compare=remotion-guofeng-starter) |
 | [Astra 1000 视频提示词合集](https://github.com/VR-Jobs/ChatGPT-6.3-Astra-1000-Video-Prompts) | 33 | — | 读库后同一模型的片子在镜头设计上明显更像样（有空间参照物、有层次、首尾呼应），但画面质感与美术水平基本没变 | [▶&nbsp;预览](https://stringers.io/skills/#compare=astra-1000-video-prompts) |
@@ -996,7 +1016,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 </details>
 
 <details>
-<summary><b>幻灯片与演示</b> · 另有 57 项</summary>
+<summary><b>幻灯片与演示</b> · 另有 61 项</summary>
 
 | 名称 | Star | 协议 | 一句话实测结论 | 预览 |
 | --- | ---: | --- | --- | --- |
@@ -1054,6 +1074,10 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 | [slideshow-skill](https://github.com/eduardo-de-bastiani/slideshow-skill) | 75 | MIT | 要上台讲原理或流程就值得装：画面克制，一页一个重点，图示按步揭示，投影上也看得清。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=slideshow-skill) |
 | [PaperBanana Slide Deck](https://github.com/PlutoLei/paperbanana-skill) | 67 | MIT | 图像模式能让一整套 7 页手绘彩色笔记风幻灯片保持统一画风和角色，组会、教学类出片惊艳 | [▶&nbsp;预览](https://stringers.io/skills/#compare=paperbanana-skill) |
 | [MethodDraw](https://github.com/whiteMo0623/MethodDraw) | 58 | MIT | 画论文方法图值得装：同题对照里，矩阵和计算过程成了画面主角，比裸跑的「面板套方框」更有辨识度。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=methoddraw) |
+| [zhouxing-ppt-skill](https://github.com/ZhouXing-AI/zhouxing-ppt-skill) | 57 | MIT | 成片干净耐看、字清楚，还能在浏览器里改字、换图 | [▶&nbsp;预览](https://stringers.io/skills/#compare=zhouxing-ppt-skill) |
+| [CVPR-Figure](https://github.com/ChizkiyahuOhayon/CVPR-Figure) | 56 | MIT | 写论文、开题要画方法图可以装，成图克制统一，像顶会正文插图，还能在 PowerPoint 里改。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=cvpr-figure) |
+| [slideops](https://github.com/glukicov/slideops) | 53 | MIT | 论好看，同一个模型不装它也能做到，封面有时还更抢眼 | [▶&nbsp;预览](https://stringers.io/skills/#compare=slideops) |
+| [slide-design-skill](https://github.com/SlideSpeak/slide-design-skill) | 51 | MIT | 装上后幻灯片更像海报，颜色更冲、封面更有气势 | [▶&nbsp;预览](https://stringers.io/skills/#compare=slide-design-skill) |
 | [BWC XIXI PPT HTML](https://github.com/whiteg2030-alt/BWC-XIXI-PPT-HTML) | 49 | — | 内置的白无常可可体让中文细标题辨识度极高，3–4 分钟稳定出一套干净带动效的 HTML 演示稿 | [▶&nbsp;预览](https://stringers.io/skills/#compare=bwc-xixi-ppt-html) |
 | [deck-dna](https://github.com/opitaru-sys/deck-dna) | 49 | MIT | 有设计师定稿参考 deck、要用代码批量出 PPTX 的人值得装，它在引号、单位、断行、密度上多修一刀 | [▶&nbsp;预览](https://stringers.io/skills/#compare=deck-dna) |
 | [鲸格 PPT（Jingge-PPT-skill）](https://github.com/jxshow/Jingge-PPT-skill) | 25 | — | 做中文讲课、汇报类纯排版演示稿时，它能把 AI 默认的卡片堆提升为克制的杂志式版面，并自带讲者备注和网页内编辑 | [▶&nbsp;预览](https://stringers.io/skills/#compare=jingge-ppt-skill) |
@@ -1112,7 +1136,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 </details>
 
 <details>
-<summary><b>品牌与海报</b> · 另有 83 项</summary>
+<summary><b>品牌与海报</b> · 另有 84 项</summary>
 
 | 名称 | Star | 协议 | 一句话实测结论 | 预览 |
 | --- | ---: | --- | --- | --- |
@@ -1134,6 +1158,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 | [banana-claude](https://github.com/AgriciDaniel/banana-claude) | 1.3k | MIT | 装上后 Gemini 出图更克制、更会给标题留白，图标集更规整 | [▶&nbsp;预览](https://stringers.io/skills/#compare=banana-claude) |
 | [gbro-cover-design](https://github.com/pyang5166/gbro-cover-design) | 1.0k | 自定义 | 会把文章的梗翻成一张抢点击的真人竖版封面，短标题和构图判断明显强于裸跑 | [▶&nbsp;预览](https://stringers.io/skills/#compare=gbro-cover-design) |
 | [Brand-building-skills](https://github.com/arnabbagxd/Brand-building-skills) | 977 | MIT | 装上并点名调用后，品牌板的画面和不装几乎一样，审美由模型本身决定 | [▶&nbsp;预览](https://stringers.io/skills/#compare=brand-building-skills) |
+| [draw-your-font](https://github.com/danilo-znamerovszkij/draw-your-font) | 910 | MIT | 拍一页手写字就能得到像本人的可用字体，做海报标题和小店物料很出彩。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=draw-your-font) |
 | [Aseprite AI Artist](https://github.com/with-pebbly/aseprite-ai-artist) | 861 | MIT | 价值在交付形态：直接在 Aseprite 里落像素、产出带图层和动画标签的可改源文件 | [▶&nbsp;预览](https://stringers.io/skills/#compare=aseprite-ai-artist) |
 | [zhijian-skills · wechat-styler](https://github.com/zjp1997720/zhijian-skills) | 795 | MIT | 公众号专用排版 Skill：暖纸底、宋体标题、大留白的安静杂志感，不改原文、一分钟出片、版式稳定 | [▶&nbsp;预览](https://stringers.io/skills/#compare=zhijian-skills) |
 | [Icon Design](https://github.com/Jaksenc/icon-design) | 747 | MIT | 整套从零画图标时，填充版和整体粗细比裸模型更利落统一，气质是 Lucide 一路的安静几何线性风 | [▶&nbsp;预览](https://stringers.io/skills/#compare=jaksenc-icon-design) |
