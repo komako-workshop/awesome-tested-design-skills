@@ -132,8 +132,10 @@ def fetch(url, binary=False):
 
 
 def find_asset(html, page_url, stem):
-    """URL of the `<stem>.<hash>.js` script the page loads (the hash changes on every deploy)."""
+    """URL of the `<stem>.<hash>.js` asset the page references (script src or catalog link href)."""
     found = re.findall(r'<script[^>]+src="((?:[^"]*/)?%s\.[0-9a-f]{6,}\.js)"' % re.escape(stem), html)
+    if not found:
+        found = re.findall(r'<link[^>]+href="((?:[^"]*/)?%s\.[0-9a-f]{6,}\.js)"' % re.escape(stem), html)
     if not found:
         raise SyncError('%s no longer loads %s.<hash>.js' % (page_url, stem))
     return urllib.parse.urljoin(page_url, found[0])
