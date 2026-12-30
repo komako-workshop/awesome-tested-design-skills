@@ -9,8 +9,8 @@
 先看真实成品和左右对比视频，再决定装不装。每天自动更新。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![1129+ 项实测 · 每日更新](https://img.shields.io/badge/1129%2B%20tested-updated%20daily-141413.svg)](https://stringers.io/skills/)
-[![1078 组装与不装对比](https://img.shields.io/badge/1078-with%20vs.%20without%20comparisons-2e9f6b.svg)](https://stringers.io/skills/)
+[![1130+ 项实测 · 每日更新](https://img.shields.io/badge/1130%2B%20tested-updated%20daily-141413.svg)](https://stringers.io/skills/)
+[![1079 组装与不装对比](https://img.shields.io/badge/1079-with%20vs.%20without%20comparisons-2e9f6b.svg)](https://stringers.io/skills/)
 [![41 项公开排雷](https://img.shields.io/badge/41-publicly%20excluded-c0392b.svg)](#publicly-excluded)
 [![CI](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2e9f6b.svg)](LICENSE)
@@ -25,7 +25,7 @@
 
 <p align="center"><sub>实测库里的真实截图。同一份需求、同一个模型，唯一的变量是装没装这个 Skill。</sub></p>
 
-**1129 个开源设计 Skill 同题实测**（装与不装各跑一遍）· **1088 张可用卡片** · **247 项值得装** · **1078 组装与不装对比** · **41 项公开排雷**
+**1130 个开源设计 Skill 同题实测**（装与不装各跑一遍）· **1089 张可用卡片** · **247 项值得装** · **1079 组装与不装对比** · **41 项公开排雷**
 
 榜单数据更新于 **2026-12-30**。每一行的「▶ 预览」都直接打开该 Skill 在 [stringers.io/skills](https://stringers.io/skills/) 上的左右对比，免费、不用登录。
 
@@ -61,7 +61,7 @@ npx skills add komako-workshop/awesome-tested-design-skills
   - [幻灯片与演示](#worth-slides-decks) (19)
   - [图表与信息图](#worth-diagrams-infographics) (19)
   - [品牌与海报](#worth-brand-posters) (30)
-- [📦 完整目录](#full-catalog) —— 其余 841 项备选可用
+- [📦 完整目录](#full-catalog) —— 其余 842 项备选可用
 - [🚫 公开排雷](#publicly-excluded) —— 41 项实测不推荐
 - [🤖 内置 Agent Skill](#built-in-agent-skill)
 - [🔬 实测方法与每日自动更新](#methodology)
@@ -70,7 +70,7 @@ npx skills add komako-workshop/awesome-tested-design-skills
 
 ## 🔥 最近新测上榜
 
-**2026-12-30 这一批新增了 18 个通过实测的 Skill**。下面是其中的亮点，其余 6 项见下方各榜单。同一批里还有 1 个项目进了[排雷名单](#publicly-excluded)。
+**2026-12-30 这一批新增了 19 个通过实测的 Skill**。下面是其中的亮点，其余 7 项见下方各榜单。同一批里还有 1 个项目进了[排雷名单](#publicly-excluded)。
 
 | 名称 | 品类 | Star | 一句话实测结论 | 预览 | 入库 |
 | --- | --- | ---: | --- | --- | --- |
@@ -425,10 +425,10 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 
 ## 📦 完整目录
 
-其余 **841** 项备选可用：都能用，但要对上场景或带着附加条件，一句话结论里写明了。加上上面的 247 项，就是全部 **1088** 张实测卡片。点开品类即可展开。
+其余 **842** 项备选可用：都能用，但要对上场景或带着附加条件，一句话结论里写明了。加上上面的 247 项，就是全部 **1089** 张实测卡片。点开品类即可展开。
 
 <details>
-<summary><b>界面与网页</b> · 另有 201 项</summary>
+<summary><b>界面与网页</b> · 另有 202 项</summary>
 
 | 名称 | Star | 协议 | 一句话实测结论 | 预览 |
 | --- | ---: | --- | --- | --- |
@@ -632,6 +632,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 | [x-post-images-hd](https://github.com/doublesq97-ui/x-post-images-hd) | 9 | — | 11 张 Refero 设计系统速查长图，切片喂给 AI 能明显收掉模板味、让配色字重克制统一 | [▶&nbsp;预览](https://stringers.io/skills/#compare=x-post-images-hd) |
 | [Design Lineage 源流](https://github.com/Jaqennn/design-lineage) | 2 | MIT | 装上后 Opus 会把你点名的流派翻译成克制的器物级产品页：灰阶加一抹朱红、细字大字标，全页只有一个跟内容绑定… | [▶&nbsp;预览](https://stringers.io/skills/#compare=design-lineage) |
 | [绯晶星轨 Ruby Orbit](https://github.com/KomariF/ruby-orbit) | 1 | MIT | 想要「白底冰晶 + 酒红宝石 + 细衬线双语菜单」这一种气质时，它两分钟出一套像游戏大厂主菜单的成品，明显高于… | [▶&nbsp;预览](https://stringers.io/skills/#compare=ruby-orbit-design) |
+| [Dashmason](https://github.com/samirmaikap/dashmason) | 0 | MIT | 用 React 做后台、又要反复换图表和配色的人可以装：成品圆润统一，换图只动那一张卡，换成暗色 38 秒。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=dashmason) |
 | [Design Details Skill](https://github.com/designdetails-io/design-details-skill) | 0 | MIT | 想要一张用真实照片、留白多、看着沉稳的产品首页，可以装：成品干净，手机版也完整。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=design-details-skill) |
 
 </details>

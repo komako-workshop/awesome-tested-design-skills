@@ -4,16 +4,16 @@
   "source": {
     "gallery_en": "https://stringers.io/en/skills/",
     "gallery_zh": "https://stringers.io/skills/",
-    "catalog_en": "catalog-en.7fcc3289.js",
-    "catalog_zh": "catalog-zh.a61e7ea2.js",
+    "catalog_en": "catalog-en.eec1ed41.js",
+    "catalog_zh": "catalog-zh.e3b5b297.js",
     "app": "app.169b5860.js",
     "updated_at": "2026-12-30"
   },
   "stats": {
-    "tested": 1129,
-    "usable": 1088,
+    "tested": 1130,
+    "usable": 1089,
     "worth_installing": 247,
-    "comparisons": 1078,
+    "comparisons": 1079,
     "excluded": 41
   },
   "skills": {
@@ -287,6 +287,7 @@
     "daily-photo-playground": {"category": "brand-posters", "first_seen": "2026-12-11", "status": "usable"},
     "dashboard-design-skill": {"category": "ui-web", "first_seen": "2026-12-11", "status": "worth"},
     "dashi-ppt-skill": {"category": "slides-decks", "first_seen": "2026-12-11", "status": "usable"},
+    "dashmason": {"category": "ui-web", "first_seen": "2026-12-30", "status": "usable"},
     "dashmotion": {"category": "video-remotion", "first_seen": "2026-12-11", "status": "usable"},
     "data-table-filters": {"category": "ui-web", "first_seen": "2026-12-11", "status": "usable"},
     "dataelement-astra-showcase": {"category": "3d-webgl", "first_seen": "2026-12-14", "status": "excluded"},
