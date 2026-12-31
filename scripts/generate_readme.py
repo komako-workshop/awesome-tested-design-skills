@@ -532,11 +532,15 @@ def render_readme(lang, entries, records, stats, today):
 
     # Built-in agent Skill
     add(T('### Prefer to ask your agent?\n', '### 想直接问你的 Agent？\n'))
-    add(T('This repo also ships `find-design-skills`, a tiny Agent Skill for Claude Code, Cursor & Codex that searches '
+    add(T('This repo also ships `find-design-skills`, a tiny Agent Skill for Claude Code, Cursor, Codex & Meta Muse that searches '
           'this same tested library and answers with a verified shortlist plus a comparison link:\n',
-          '本仓库同时内置了一个很小的 Agent Skill `find-design-skills`（支持 Claude Code、Cursor、Codex）：'
+          '本仓库同时内置了一个很小的 Agent Skill `find-design-skills`（支持 Claude Code、Cursor、Codex、Meta Muse）：'
           '它检索的就是这份实测库，回你一份核对过的候选清单和一条对比链接：\n'))
     add('```bash\nnpx skills add %s\n```\n' % REPO)
+    add(T('Using **Meta Muse**? Paste this directly into Muse chat (Muse clones the repo and installs `find-design-skills` into its own custom skills after your two safety approvals — no `npx` needed):\n',
+          '用 **Meta Muse**？直接在 Muse 聊天里发下面这句（按提示点两次确认后，Muse 会把 `find-design-skills` 装进自己的自定义 Skill，不用跑 `npx`）：\n'))
+    add(T('```text\nInstall find-design-skills from https://github.com/%s into your custom skills.\n```\n' % REPO,
+          '```text\n帮我安装 https://github.com/%s 里的 find-design-skills 到你的自定义 Skill。\n```\n' % REPO))
     add(T('```text\n'
           "# 1. Describe what you're building\n"
           "I'm building a SaaS landing page with Apple-style scroll animations. Shortlist the best open-source design skills.\n"
@@ -675,6 +679,10 @@ def render_readme(lang, entries, records, stats, today):
     add('| %s | `npx skills add %s -g -y` |' % (T('Global, no prompts', '全局安装、免确认'), REPO))
     add('| %s | `/plugin marketplace add %s` %s `/plugin install find-design-skills@find-design-skills` |'
         % (T('Claude Code plugin', 'Claude Code 插件'), REPO, T('then', '然后')))
+    add('| %s | %s |' % (
+        'Meta Muse',
+        T('Send in chat: `Install find-design-skills from https://github.com/%s into your custom skills` (approve GitHub access + install prompt)' % REPO,
+          '聊天直发：`帮我安装 https://github.com/%s 里的 find-design-skills 到你的自定义 Skill`（点两次安全确认即可）' % REPO)))
     add('| %s | %s |\n' % (
         T('By hand', '手动'),
         T("copy [`skills/find-design-skills/`](skills/find-design-skills/) into your agent's skills folder",

@@ -39,7 +39,7 @@ sync_repo_description() {
   desc=$(python3 -c '
 import json
 s = json.load(open("data/catalog.json"))["stats"]
-print("Awesome Tested Design Skills for Claude Code, Cursor & Codex — %s open-source UI, frontend, motion, 3D & video AI design Skills tested side-by-side (%s worth installing, %s publicly excluded), updated daily with live video previews." % (format(s["tested"], ","), format(s["worth_installing"], ","), format(s["excluded"], ",")))
+print("Awesome Tested Design Skills for Claude Code, Cursor, Codex & Meta Muse — %s open-source UI, frontend, motion, 3D & video AI design Skills tested side-by-side (%s worth installing, %s publicly excluded), updated daily with live video previews." % (format(s["tested"], ","), format(s["worth_installing"], ","), format(s["excluded"], ",")))
 ')
   cur=$(gh repo view komako-workshop/awesome-tested-design-skills --json description --jq .description 2>/dev/null || true)
   if [ "$cur" != "$desc" ]; then

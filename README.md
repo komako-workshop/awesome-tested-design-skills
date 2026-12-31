@@ -31,10 +31,16 @@ Catalog last updated **2026-12-31**. Every `▶ Preview` link opens that Skill's
 
 ### Prefer to ask your agent?
 
-This repo also ships `find-design-skills`, a tiny Agent Skill for Claude Code, Cursor & Codex that searches this same tested library and answers with a verified shortlist plus a comparison link:
+This repo also ships `find-design-skills`, a tiny Agent Skill for Claude Code, Cursor, Codex & Meta Muse that searches this same tested library and answers with a verified shortlist plus a comparison link:
 
 ```bash
 npx skills add komako-workshop/awesome-tested-design-skills
+```
+
+Using **Meta Muse**? Paste this directly into Muse chat (Muse clones the repo and installs `find-design-skills` into its own custom skills after your two safety approvals — no `npx` needed):
+
+```text
+Install find-design-skills from https://github.com/komako-workshop/awesome-tested-design-skills into your custom skills.
 ```
 
 ```text
@@ -1405,6 +1411,7 @@ The other **851** usable Skills. Each one works, but only for the right brief or
 | Any agent (interactive) | `npx skills add komako-workshop/awesome-tested-design-skills` |
 | Global, no prompts | `npx skills add komako-workshop/awesome-tested-design-skills -g -y` |
 | Claude Code plugin | `/plugin marketplace add komako-workshop/awesome-tested-design-skills` then `/plugin install find-design-skills@find-design-skills` |
+| Meta Muse | Send in chat: `Install find-design-skills from https://github.com/komako-workshop/awesome-tested-design-skills into your custom skills` (approve GitHub access + install prompt) |
 | By hand | copy [`skills/find-design-skills/`](skills/find-design-skills/) into your agent's skills folder |
 
 - **Evidence, not vibes.** Every pick comes from a test card. If a name has no card, the Skill will not recommend it.

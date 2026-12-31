@@ -31,10 +31,16 @@
 
 ### 想直接问你的 Agent？
 
-本仓库同时内置了一个很小的 Agent Skill `find-design-skills`（支持 Claude Code、Cursor、Codex）：它检索的就是这份实测库，回你一份核对过的候选清单和一条对比链接：
+本仓库同时内置了一个很小的 Agent Skill `find-design-skills`（支持 Claude Code、Cursor、Codex、Meta Muse）：它检索的就是这份实测库，回你一份核对过的候选清单和一条对比链接：
 
 ```bash
 npx skills add komako-workshop/awesome-tested-design-skills
+```
+
+用 **Meta Muse**？直接在 Muse 聊天里发下面这句（按提示点两次确认后，Muse 会把 `find-design-skills` 装进自己的自定义 Skill，不用跑 `npx`）：
+
+```text
+帮我安装 https://github.com/komako-workshop/awesome-tested-design-skills 里的 find-design-skills 到你的自定义 Skill。
 ```
 
 ```text
@@ -1405,6 +1411,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 | 任意 Agent（交互式） | `npx skills add komako-workshop/awesome-tested-design-skills` |
 | 全局安装、免确认 | `npx skills add komako-workshop/awesome-tested-design-skills -g -y` |
 | Claude Code 插件 | `/plugin marketplace add komako-workshop/awesome-tested-design-skills` 然后 `/plugin install find-design-skills@find-design-skills` |
+| Meta Muse | 聊天直发：`帮我安装 https://github.com/komako-workshop/awesome-tested-design-skills 里的 find-design-skills 到你的自定义 Skill`（点两次安全确认即可） |
 | 手动 | 把 [`skills/find-design-skills/`](skills/find-design-skills/) 复制到 Agent 的 skills 目录 |
 
 - **看证据，不看感觉。** 每一个推荐都来自一张实测卡片；没有卡片的名字，Skill 不会推荐。
