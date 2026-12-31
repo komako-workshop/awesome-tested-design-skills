@@ -33,8 +33,23 @@ if ! TEST_LOG=$(python3 -m unittest discover -s tests 2>&1); then
 fi
 
 # 3. Commit and push only if something changed.
+sync_repo_description() {
+  command -v gh >/dev/null 2>&1 || return 0
+  local desc cur
+  desc=$(python3 -c '
+import json
+s = json.load(open("data/catalog.json"))["stats"]
+print(f"Awesome Tested Design Skills for Claude Code, Cursor & Codex — {s[\"tested\"]:,} open-source UI, frontend, motion, 3D & video AI design Skills tested side-by-side ({s[\"worth_installing\"]:,} worth installing, {s[\"excluded\"]:,} publicly excluded), updated daily with live video previews.")
+')
+  cur=$(gh repo view komako-workshop/awesome-tested-design-skills --json description --jq .description 2>/dev/null || true)
+  if [ "$cur" != "$desc" ]; then
+    gh repo edit komako-workshop/awesome-tested-design-skills --description "$desc" >/dev/null 2>&1 || true
+  fi
+}
+
 git add -- "${GENERATED[@]}"
 if git diff --cached --quiet; then
+  sync_repo_description
   echo "sync_daily: already up to date"
   exit 0
 fi
@@ -44,4 +59,5 @@ git -c user.name="$(git config user.name || echo stringers-sync)" \
     -c user.email="$(git config user.email || echo stringers-sync@users.noreply.github.com)" \
     commit --quiet -m "docs: daily sync awesome tested design skills (${TESTED} tested)"
 git push --quiet origin "HEAD:$BRANCH"
+sync_repo_description
 echo "sync_daily: pushed $(git rev-parse --short HEAD) (${TESTED} tested)"
