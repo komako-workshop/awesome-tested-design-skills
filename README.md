@@ -9,8 +9,8 @@ Every open-source design Skill below was run on the same brief **with vs. withou
 preview real outputs & side-by-side videos before installing. Updated automatically every day.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![1138+ tested · updated daily](https://img.shields.io/badge/1138%2B%20tested-updated%20daily-141413.svg)](https://stringers.io/en/skills/)
-[![1087 with vs. without comparisons](https://img.shields.io/badge/1087-with%20vs.%20without%20comparisons-2e9f6b.svg)](https://stringers.io/en/skills/)
+[![1139+ tested · updated daily](https://img.shields.io/badge/1139%2B%20tested-updated%20daily-141413.svg)](https://stringers.io/en/skills/)
+[![1088 with vs. without comparisons](https://img.shields.io/badge/1088-with%20vs.%20without%20comparisons-2e9f6b.svg)](https://stringers.io/en/skills/)
 [![41 publicly excluded](https://img.shields.io/badge/41-publicly%20excluded-c0392b.svg)](#publicly-excluded)
 [![CI](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2e9f6b.svg)](LICENSE)
@@ -25,9 +25,9 @@ preview real outputs & side-by-side videos before installing. Updated automatica
 
 <p align="center"><sub>Real captures from the test library. Same brief, same model — the only difference is the Skill.</sub></p>
 
-**1138 open-source design Skills tested side-by-side** (with vs. without on the same brief) · **1097 curated cards** · **247 worth installing** · **1087 with/without comparisons** · **41 publicly excluded**
+**1139 open-source design Skills tested side-by-side** (with vs. without on the same brief) · **1098 curated cards** · **247 worth installing** · **1088 with/without comparisons** · **41 publicly excluded**
 
-Catalog last updated **2026-12-30**. Every `▶ Preview` link opens that Skill's side-by-side comparison on [stringers.io/en/skills](https://stringers.io/en/skills/) — free, no login.
+Catalog last updated **2026-12-31**. Every `▶ Preview` link opens that Skill's side-by-side comparison on [stringers.io/en/skills](https://stringers.io/en/skills/) — free, no login.
 
 ### Prefer to ask your agent?
 
@@ -61,7 +61,7 @@ Look at my current project's stack and pick a few design skills for de-AI-ing th
   - [Slides & Decks](#worth-slides-decks) (19)
   - [Diagrams & Infographics](#worth-diagrams-infographics) (19)
   - [Brand & Posters](#worth-brand-posters) (30)
-- [📦 Full Catalog](#full-catalog) — the other 850 usable Skills
+- [📦 Full Catalog](#full-catalog) — the other 851 usable Skills
 - [🚫 Publicly Excluded](#publicly-excluded) — 41 tested duds
 - [🤖 Built-in Agent Skill](#built-in-agent-skill)
 - [🔬 Methodology & Daily Auto-Updates](#methodology)
@@ -70,10 +70,11 @@ Look at my current project's stack and pick a few design skills for de-AI-ing th
 
 ## 🔥 Latest Additions
 
-**27 Skills passed testing and joined the list with the 2026-12-30 update.** The highlights are below; the other 15 are in the lists further down. The same batch also sent 1 project to the [excluded list](#publicly-excluded).
+**1 Skill passed testing and joined the list with the 2026-12-31 update.** The highlights are below.
 
 | Name | Category | Stars | Tested takeaway | Preview | Added |
 | --- | --- | ---: | --- | --- | --- |
+| [Semi Design](https://github.com/DouyinFE/semi-design) | UI & Web | 11.0k | Worth installing if you already use Semi or your team will maintain a React admin over the long term: controls and dark mode are ready-made, and looking up docs needs no API key. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=semi-design) | 2026&#8209;12&#8209;31 |
 | ⭐ [Fil](https://github.com/MengTo/fil) | UI & Web | 200 | Worth installing for brand pages that win people over with visuals: on the same brief, the page built with Fil looks like a live-action commercial and the one without looks like a 3D demo… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=mengto-fil) | 2026&#8209;12&#8209;30 |
 | ⭐ [Seedance Shot Design](https://github.com/woodfantasy/Seedance-ShotDesign-Skills) | Video & Remotion | 142 | Worth installing if you make narrative or action shorts with Jimeng / Seedance: from the same one-line request, its storyboard gave the video faces, a punchline and an ending, and the… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=seedance-shotdesign-skills) | 2026&#8209;12&#8209;30 |
 | ⭐ [whole-form-soft-skeuomorphism](https://github.com/TheRealElliot13/whole-form-soft-skeuomorphism) | Brand & Posters | 54 | Worth installing if you are making an app icon and have an image generation tool at hand: with it, the same model moved from a symbol stuck on a base plate to a complete physical object… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=whole-form-soft-skeuomorphism) | 2026&#8209;12&#8209;30 |
@@ -85,7 +86,6 @@ Look at my current project's stack and pick a few design skills for de-AI-ing th
 | [Bleed](https://github.com/R44VC0RP/bleed) | Other | 211 | Worth installing for posters and full event collateral that need repeated text and size changes: the result is a design file you can open and edit layer by layer, and adding a landscape… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=bleed) | 2026&#8209;12&#8209;30 |
 | [Subtle](https://github.com/0xpratzyy/subtle) | Video & Remotion | 195 | If you often make English talking-head videos, it is worth installing: the captions are set like a magazine layout, a new style renders in a dozen or so seconds, and the large type rising… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=subtle) | 2026&#8209;12&#8209;30 |
 | [claude-2D-animation](https://github.com/sanskarprajapati/claude-2D-animation) | Video & Remotion | 146 | It can make ten-second comic-strip-style joke animations with readable facial expressions and quick line delivery. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=claude-2d-animation) | 2026&#8209;12&#8209;30 |
-| [unslop-ui](https://github.com/una/unslop-ui) | UI & Web | 113 | If you have an admin or form page that reads as AI-made at a glance, it is worth installing: in a little over two minutes it cleans the page into a quiet, tidy, trustworthy product UI… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=una-unslop-ui) | 2026&#8209;12&#8209;30 |
 
 <sub>⭐ = made the Worth Installing list. The rest are situational: usable, but only for the right brief.</sub>
 
@@ -425,10 +425,10 @@ Logos, brand kits, posters, covers, illustrations, icons, social cards.
 
 ## 📦 Full Catalog
 
-The other **850** usable Skills. Each one works, but only for the right brief or with a caveat — the takeaway says which. Together with the 247 above, that is all **1097** tested cards. Click a category to expand it.
+The other **851** usable Skills. Each one works, but only for the right brief or with a caveat — the takeaway says which. Together with the 247 above, that is all **1098** tested cards. Click a category to expand it.
 
 <details>
-<summary><b>UI &amp; Web</b> · 202 more</summary>
+<summary><b>UI &amp; Web</b> · 203 more</summary>
 
 | Name | Stars | License | Tested takeaway | Preview |
 | --- | ---: | --- | --- | --- |
@@ -448,6 +448,7 @@ The other **850** usable Skills. Each one works, but only for the right brief or
 | [jakubkrehel/skills (Interfaces skills by Jakub Krehel)](https://github.com/jakubkrehel/skills) | 14.0k | MIT | It won't make a page look better at a glance, but it makes product components more restrained, steadier, and less likely to break. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=jakubkrehel-skills) |
 | [Base UI](https://github.com/mui/base-ui) | 11.6k | MIT | An unstyled React interaction foundation: installing it won't make the page look better, since the aesthetics come entirely from… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=base-ui) |
 | [anti-slop (antislop)](https://github.com/miqdadbadjuber/anti-slop) | 11.3k | MIT | It eliminates invented customers, data, and prices, and strips the template look. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=anti-slop) |
+| [Semi Design](https://github.com/DouyinFE/semi-design) | 11.0k | Custom | Worth installing if you already use Semi or your team will maintain a React admin over the long term: controls and dark mode are… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=semi-design) |
 | [UI SDK (vercel-labs/ui)](https://github.com/vercel-labs/ui) | 9.0k | Apache-2.0 | It's an interaction component library, not an aesthetics skill: the SaaS workbench and settings center look almost the same with… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=vercel-labs-ui) |
 | [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign) | 8.3k | MIT | With the same model, output is more restrained and has an editorial, bookish feel, and it ships a palette/density tuning panel. | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=open-codesign) |
 | [Cult UI](https://github.com/nolly-studio/cult-ui) | 8.0k | MIT | It adds a few polished motion pieces to AI/developer product pages that are hard to hand-write (jittering sphere, streaming… | [▶&nbsp;Preview](https://stringers.io/en/skills/#compare=cult-ui) |

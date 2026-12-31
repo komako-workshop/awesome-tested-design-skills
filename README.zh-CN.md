@@ -9,8 +9,8 @@
 先看真实成品和左右对比视频，再决定装不装。每天自动更新。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![1138+ 项实测 · 每日更新](https://img.shields.io/badge/1138%2B%20tested-updated%20daily-141413.svg)](https://stringers.io/skills/)
-[![1087 组装与不装对比](https://img.shields.io/badge/1087-with%20vs.%20without%20comparisons-2e9f6b.svg)](https://stringers.io/skills/)
+[![1139+ 项实测 · 每日更新](https://img.shields.io/badge/1139%2B%20tested-updated%20daily-141413.svg)](https://stringers.io/skills/)
+[![1088 组装与不装对比](https://img.shields.io/badge/1088-with%20vs.%20without%20comparisons-2e9f6b.svg)](https://stringers.io/skills/)
 [![41 项公开排雷](https://img.shields.io/badge/41-publicly%20excluded-c0392b.svg)](#publicly-excluded)
 [![CI](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2e9f6b.svg)](LICENSE)
@@ -25,9 +25,9 @@
 
 <p align="center"><sub>实测库里的真实截图。同一份需求、同一个模型，唯一的变量是装没装这个 Skill。</sub></p>
 
-**1138 个开源设计 Skill 同题实测**（装与不装各跑一遍）· **1097 张可用卡片** · **247 项值得装** · **1087 组装与不装对比** · **41 项公开排雷**
+**1139 个开源设计 Skill 同题实测**（装与不装各跑一遍）· **1098 张可用卡片** · **247 项值得装** · **1088 组装与不装对比** · **41 项公开排雷**
 
-榜单数据更新于 **2026-12-30**。每一行的「▶ 预览」都直接打开该 Skill 在 [stringers.io/skills](https://stringers.io/skills/) 上的左右对比，免费、不用登录。
+榜单数据更新于 **2026-12-31**。每一行的「▶ 预览」都直接打开该 Skill 在 [stringers.io/skills](https://stringers.io/skills/) 上的左右对比，免费、不用登录。
 
 ### 想直接问你的 Agent？
 
@@ -61,7 +61,7 @@ npx skills add komako-workshop/awesome-tested-design-skills
   - [幻灯片与演示](#worth-slides-decks) (19)
   - [图表与信息图](#worth-diagrams-infographics) (19)
   - [品牌与海报](#worth-brand-posters) (30)
-- [📦 完整目录](#full-catalog) —— 其余 850 项备选可用
+- [📦 完整目录](#full-catalog) —— 其余 851 项备选可用
 - [🚫 公开排雷](#publicly-excluded) —— 41 项实测不推荐
 - [🤖 内置 Agent Skill](#built-in-agent-skill)
 - [🔬 实测方法与每日自动更新](#methodology)
@@ -70,10 +70,11 @@ npx skills add komako-workshop/awesome-tested-design-skills
 
 ## 🔥 最近新测上榜
 
-**2026-12-30 这一批新增了 27 个通过实测的 Skill**。下面是其中的亮点，其余 15 项见下方各榜单。同一批里还有 1 个项目进了[排雷名单](#publicly-excluded)。
+**2026-12-31 这一批新增了 1 个通过实测的 Skill**。下面是其中的亮点。
 
 | 名称 | 品类 | Star | 一句话实测结论 | 预览 | 入库 |
 | --- | --- | ---: | --- | --- | --- |
+| [Semi Design](https://github.com/DouyinFE/semi-design) | 界面与网页 | 11.0k | 已经在用 Semi，或者团队要长期做 React 后台，值得装：控件和暗色现成，查文档免密钥。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=semi-design) | 2026&#8209;12&#8209;31 |
 | ⭐ [Fil](https://github.com/MengTo/fil) | 界面与网页 | 200 | 做靠画面打动人的品牌页，值得装：同一道题，接上 Fil 的网页像实拍广告，不接的像三维演示，还能用同一批图剪出预告片、手工改网页。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=mengto-fil) | 2026&#8209;12&#8209;30 |
 | ⭐ [Seedance Shot Design](https://github.com/woodfantasy/Seedance-ShotDesign-Skills) | 视频与 Remotion | 142 | 用即梦 / Seedance 拍剧情、动作短片的人值得装：同一句需求，它写出的分镜让片子有脸、有笑点、有收尾，产品动作也更干净。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=seedance-shotdesign-skills) | 2026&#8209;12&#8209;30 |
 | ⭐ [whole-form-soft-skeuomorphism](https://github.com/TheRealElliot13/whole-form-soft-skeuomorphism) | 品牌与海报 | 54 | 要做 App 图标、手边又有生图工具，就值得装：同一个模型装上后，图标从“底板上贴个符号”变成一件完整的实物，质感和记忆点都更强。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=whole-form-soft-skeuomorphism) | 2026&#8209;12&#8209;30 |
@@ -85,7 +86,6 @@ npx skills add komako-workshop/awesome-tested-design-skills
 | [Bleed](https://github.com/R44VC0RP/bleed) | 其他 | 211 | 要反复改字、改尺寸的海报和整套活动物料，值得装：成品是一份能打开、能逐层修改的设计稿，加一张横图只要 70 秒。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=bleed) | 2026&#8209;12&#8209;30 |
 | [Subtle](https://github.com/0xpratzyy/subtle) | 视频与 Remotion | 195 | 常做英文口播就值得装：字幕像杂志排版，换一款风格十几秒出片，大字从人背后升起来很惊艳。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=subtle) | 2026&#8209;12&#8209;30 |
 | [claude-2D-animation](https://github.com/sanskarprajapati/claude-2D-animation) | 视频与 Remotion | 146 | 能做出条漫味的十秒讲段子动画，人物表情好认、换台词快 | [▶&nbsp;预览](https://stringers.io/skills/#compare=claude-2d-animation) | 2026&#8209;12&#8209;30 |
-| [unslop-ui](https://github.com/una/unslop-ui) | 界面与网页 | 113 | 手里有一眼 AI 味的后台或表单页，值得装：两分多钟清成安静、整齐、可信的产品界面，数据和操作都还在。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=una-unslop-ui) | 2026&#8209;12&#8209;30 |
 
 <sub>⭐ = 进入「值得装」榜单；其余为看场景备选：能用，但要对上合适的需求。</sub>
 
@@ -425,10 +425,10 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 
 ## 📦 完整目录
 
-其余 **850** 项备选可用：都能用，但要对上场景或带着附加条件，一句话结论里写明了。加上上面的 247 项，就是全部 **1097** 张实测卡片。点开品类即可展开。
+其余 **851** 项备选可用：都能用，但要对上场景或带着附加条件，一句话结论里写明了。加上上面的 247 项，就是全部 **1098** 张实测卡片。点开品类即可展开。
 
 <details>
-<summary><b>界面与网页</b> · 另有 202 项</summary>
+<summary><b>界面与网页</b> · 另有 203 项</summary>
 
 | 名称 | Star | 协议 | 一句话实测结论 | 预览 |
 | --- | ---: | --- | --- | --- |
@@ -448,6 +448,7 @@ three.js 场景、着色器、Blender 流程、可交互 3D。
 | [jakubkrehel/skills（Interfaces skills by Jakub Krehel）](https://github.com/jakubkrehel/skills) | 14.0k | MIT | 不会让页面一眼更好看，但让产品组件更克制、更稳、少翻车 | [▶&nbsp;预览](https://stringers.io/skills/#compare=jakubkrehel-skills) |
 | [Base UI](https://github.com/mui/base-ui) | 11.6k | MIT | 无样式的 React 交互底座：装上不会让页面变好看，审美全靠模型自己写的 CSS | [▶&nbsp;预览](https://stringers.io/skills/#compare=base-ui) |
 | [anti-slop (antislop)](https://github.com/miqdadbadjuber/anti-slop) | 11.3k | MIT | 它能根除 AI 编造的客户、数据和价格，也能去掉模板脸。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=anti-slop) |
+| [Semi Design](https://github.com/DouyinFE/semi-design) | 11.0k | 自定义 | 已经在用 Semi，或者团队要长期做 React 后台，值得装：控件和暗色现成，查文档免密钥。 | [▶&nbsp;预览](https://stringers.io/skills/#compare=semi-design) |
 | [UI SDK (vercel-labs/ui)](https://github.com/vercel-labs/ui) | 9.0k | Apache-2.0 | 它是交互零件库，不是审美 Skill：装与不装做出的 SaaS 工作台和设置中心观感几乎一样 | [▶&nbsp;预览](https://stringers.io/skills/#compare=vercel-labs-ui) |
 | [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign) | 8.3k | MIT | 同模型下出片更克制、有编辑部书卷气，还自带配色/密度微调面板 | [▶&nbsp;预览](https://stringers.io/skills/#compare=open-codesign) |
 | [Cult UI](https://github.com/nolly-studio/cult-ui) | 8.0k | MIT | 能给 AI/开发者产品页添几处手写难及的高级动效（抖动球体、流式终端、滚动数字、展开卡），但组件风格不统一、需… | [▶&nbsp;预览](https://stringers.io/skills/#compare=cult-ui) |

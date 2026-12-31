@@ -4,16 +4,16 @@
   "source": {
     "gallery_en": "https://stringers.io/en/skills/",
     "gallery_zh": "https://stringers.io/skills/",
-    "catalog_en": "catalog-en.e1c7de51.js",
-    "catalog_zh": "catalog-zh.b491d5ba.js",
+    "catalog_en": "catalog-en.7df41915.js",
+    "catalog_zh": "catalog-zh.572cc64b.js",
     "app": "app.169b5860.js",
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
   },
   "stats": {
-    "tested": 1138,
-    "usable": 1097,
+    "tested": 1139,
+    "usable": 1098,
     "worth_installing": 247,
-    "comparisons": 1087,
+    "comparisons": 1088,
     "excluded": 41
   },
   "skills": {
@@ -910,6 +910,7 @@
     "seedance-2-0": {"category": "video-remotion", "first_seen": "2026-12-11", "status": "usable"},
     "seedance-shotdesign-skills": {"category": "video-remotion", "first_seen": "2026-12-30", "status": "worth"},
     "selia": {"category": "ui-web", "first_seen": "2026-12-11", "status": "usable"},
+    "semi-design": {"category": "ui-web", "first_seen": "2026-12-31", "status": "usable"},
     "senlindesign-taste-skill": {"category": "ui-web", "first_seen": "2026-12-11", "status": "usable"},
     "sfsym": {"category": "brand-posters", "first_seen": "2026-12-11", "status": "usable"},
     "sfx-kit": {"category": "video-remotion", "first_seen": "2026-12-11", "status": "worth"},
