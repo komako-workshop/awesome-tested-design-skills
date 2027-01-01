@@ -34,16 +34,17 @@ fi
 
 # 3. Commit and push only if something changed.
 sync_repo_description() {
-  command -v gh >/dev/null 2>&1 || return 0
-  local desc cur
+  local gh_bin desc cur
+  gh_bin=$(command -v gh 2>/dev/null || ([ -x "$HOME/.local/bin/gh" ] && echo "$HOME/.local/bin/gh") || true)
+  [ -n "$gh_bin" ] || return 0
   desc=$(python3 -c '
 import json
 s = json.load(open("data/catalog.json"))["stats"]
 print("Awesome Tested Design Skills for Claude Code, Cursor, Codex & Meta Muse — %s open-source UI, frontend, motion, 3D & video AI design Skills tested side-by-side (%s worth installing, %s publicly excluded), updated daily with live video previews." % (format(s["tested"], ","), format(s["worth_installing"], ","), format(s["excluded"], ",")))
 ')
-  cur=$(gh repo view komako-workshop/awesome-tested-design-skills --json description --jq .description 2>/dev/null || true)
+  cur=$("$gh_bin" repo view komako-workshop/awesome-tested-design-skills --json description --jq .description 2>/dev/null || true)
   if [ "$cur" != "$desc" ]; then
-    gh repo edit komako-workshop/awesome-tested-design-skills --description "$desc" >/dev/null 2>&1 || true
+    "$gh_bin" repo edit komako-workshop/awesome-tested-design-skills --description "$desc" >/dev/null 2>&1 || true
   fi
 }
 
